@@ -1,0 +1,13 @@
+; MASTER ROM BUILDER
+
+* = $2000
+!source "2000.tas"
+
+* = $4000
+!source "4000.tas"
+
+* = $6000
+!source "6000.tas"
+
+* = $A000
+!source "a000.tas"

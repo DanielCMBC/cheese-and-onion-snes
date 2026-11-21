@@ -1,0 +1,9 @@
+# Game data and images: never touch line endings
+*.prg binary
+*.bin binary
+*.d64 binary
+*.sfc binary
+*.vsf binary
+*.exe binary
+*.png binary
+*.PNG binary

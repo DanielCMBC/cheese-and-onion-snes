@@ -1,0 +1,3810 @@
+;
+; **** ZP FIELDS **** 
+;
+f00 = $00
+f2A = $2A
+f3B = $3B
+f45 = $45
+f4C = $4C
+f4D = $4D
+f4E = $4E
+f53 = $53
+;
+; **** ZP ABSOLUTE ADRESSES **** 
+;
+a0A = $0A
+a0B = $0B
+a2A = $2A
+a31 = $31
+a3B = $3B
+a41 = $41
+a45 = $45
+a48 = $48
+a4F = $4F
+a52 = $52
+a53 = $53
+a59 = $59
+;
+; **** ZP POINTERS **** 
+;
+p02 = $02
+p0A = $0A
+p23 = $23
+p3B = $3B
+p43 = $43
+p44 = $44
+p4B = $4B
+p4F = $4F
+p50 = $50
+p53 = $53
+p54 = $54
+p55 = $55
+p59 = $59
+;
+; **** FIELDS **** 
+;
+f002A = $002A
+f003E = $003E
+f00A0 = $00A0
+f012D = $012D
+f013E = $013E
+f0146 = $0146
+f0182 = $0182
+f01B9 = $01B9
+f0348 = $0348
+f1780 = $1780
+f4142 = $4142
+f4145 = $4145
+f4441 = $4441
+f454D = $454D
+f454E = $454E
+f4550 = $4550
+f4742 = $4742
+f483B = $483B
+f4948 = $4948
+f4E4F = $4E4F
+f4F54 = $4F54
+f5053 = $5053
+f5954 = $5954
+f6250 = $6250
+f63A0 = $63A0
+f6A20 = $6A20
+f6F20 = $6F20
+f6F60 = $6F60
+f7070 = $7070
+f70B0 = $70B0
+f7E4E = $7E4E
+fA03D = $A03D
+fA33C = $A33C
+fA34E = $A34E
+;
+; **** ABSOLUTE ADRESSES **** 
+;
+a0100 = $0100
+a0104 = $0104
+a0108 = $0108
+a010C = $010C
+a010D = $010D
+a0111 = $0111
+a0113 = $0113
+a0114 = $0114
+a0116 = $0116
+a0117 = $0117
+a0118 = $0118
+a0119 = $0119
+a011A = $011A
+a011D = $011D
+a011E = $011E
+a011F = $011F
+a0120 = $0120
+a0121 = $0121
+a0122 = $0122
+a0123 = $0123
+a0124 = $0124
+a0125 = $0125
+a0126 = $0126
+a0127 = $0127
+a0128 = $0128
+a0129 = $0129
+a012A = $012A
+a012B = $012B
+a012C = $012C
+a012E = $012E
+a0131 = $0131
+a0132 = $0132
+a0133 = $0133
+a0134 = $0134
+a0136 = $0136
+a0138 = $0138
+a0144 = $0144
+a0145 = $0145
+a014E = $014E
+a014F = $014F
+a0150 = $0150
+a0154 = $0154
+a0155 = $0155
+a0158 = $0158
+a016F = $016F
+a0173 = $0173
+a0180 = $0180
+a0181 = $0181
+a01B2 = $01B2
+a01B3 = $01B3
+a01B4 = $01B4
+a01B5 = $01B5
+a01B8 = $01B8
+a01BE = $01BE
+a01BF = $01BF
+a01C0 = $01C0
+a01C1 = $01C1
+a01C2 = $01C2
+a01C3 = $01C3
+a01C4 = $01C4
+a01C5 = $01C5
+a01C6 = $01C6
+a01C7 = $01C7
+a0314 = $0314
+a0315 = $0315
+a0316 = $0316
+a0317 = $0317
+a0318 = $0318
+a033C = $033C
+a033D = $033D
+a033E = $033E
+a033F = $033F
+a0340 = $0340
+a0341 = $0341
+a0345 = $0345
+a0346 = $0346
+a0349 = $0349
+a034A = $034A
+a034D = $034D
+a034E = $034E
+a034F = $034F
+a0350 = $0350
+a0351 = $0351
+a0352 = $0352
+a0353 = $0353
+a0354 = $0354
+a0355 = $0355
+a0356 = $0356
+a035D = $035D
+a035E = $035E
+a035F = $035F
+a0360 = $0360
+a0361 = $0361
+a0362 = $0362
+a0363 = $0363
+a0364 = $0364
+a11B1 = $11B1
+a11B2 = $11B2
+a11BD = $11BD
+a11BE = $11BE
+a11C1 = $11C1
+a11C2 = $11C2
+a11CD = $11CD
+a11CE = $11CE
+a1210 = $1210
+a1211 = $1211
+a1212 = $1212
+a1213 = $1213
+a1214 = $1214
+a1215 = $1215
+a1220 = $1220
+a1221 = $1221
+a1222 = $1222
+a1223 = $1223
+a1224 = $1224
+a1225 = $1225
+a1230 = $1230
+a1231 = $1231
+a1245 = $1245
+a1246 = $1246
+a1247 = $1247
+a1248 = $1248
+a1249 = $1249
+a124A = $124A
+a124B = $124B
+a1255 = $1255
+a1256 = $1256
+a1257 = $1257
+a1258 = $1258
+a1259 = $1259
+a125A = $125A
+a125B = $125B
+a15B1 = $15B1
+a15B2 = $15B2
+a15BD = $15BD
+a15BE = $15BE
+a15C1 = $15C1
+a15C2 = $15C2
+a15CD = $15CD
+a15CE = $15CE
+a1610 = $1610
+a1611 = $1611
+a1612 = $1612
+a1613 = $1613
+a1614 = $1614
+a1615 = $1615
+a1620 = $1620
+a1621 = $1621
+a1622 = $1622
+a1623 = $1623
+a1624 = $1624
+a1625 = $1625
+a1630 = $1630
+a1631 = $1631
+a1645 = $1645
+a1646 = $1646
+a1647 = $1647
+a1648 = $1648
+a1649 = $1649
+a164A = $164A
+a164B = $164B
+a1655 = $1655
+a1656 = $1656
+a1657 = $1657
+a1658 = $1658
+a1659 = $1659
+a165A = $165A
+a165B = $165B
+a172D = $172D
+a444F = $444F
+a4545 = $4545
+a4552 = $4552
+a4845 = $4845
+a494E = $494E
+a4E45 = $4E45
+a4E55 = $4E55
+a5245 = $5245
+a5247 = $5247
+a534E = $534E
+a5554 = $5554
+a9000 = $9000
+a9001 = $9001
+a9002 = $9002
+a9004 = $9004
+a9005 = $9005
+a900A = $900A
+a900B = $900B
+a900C = $900C
+a900D = $900D
+a900E = $900E
+a900F = $900F
+;
+; **** POINTERS **** 
+;
+p010A = $010A
+p010B = $010B
+p010E = $010E
+p7010 = $7010
+;
+; **** EXTERNAL JUMPS **** 
+;
+e4000 = $4000    ; External - must be defined elsewhere
+e400B = $400B
+eA067 = $A067
+eA07F = $A07F
+eA081 = $A081
+eA0DE = $A0DE
+eA0E5 = $A0E5
+eA0EE = $A0EE
+eA12A = $A12A
+eA133 = $A133
+eA142 = $A142
+eA150 = $A150
+eA155 = $A155
+eA15A = $A15A
+eA15F = $A15F
+eA16B = $A16B
+eA178 = $A178
+eA17A = $A17A
+eA181 = $A181
+eA1C2 = $A1C2
+eA1CA = $A1CA
+eA21F = $A21F
+eA272 = $A272
+eA2B9 = $A2B9
+eA2CD = $A2CD
+eA2CF = $A2CF
+eA2E5 = $A2E5
+eA2FC = $A2FC
+eA314 = $A314
+eA329 = $A329
+eA7AD = $A7AD
+eA8B4 = $A8B4
+eA9BC = $A9BC
+eAFCA = $AFCA
+eB018 = $B018
+eB066 = $B066
+eB0B8 = $B0B8
+eB10A = $B10A
+eB8F8 = $B8F8
+eBA9B = $BA9B
+
+        * = $2000
+
+s2000   LDX a0314    ;IRQ
+b2003   CPX a9004
+        BNE b2003
+        RTS
+        LDA a0314    ;IRQ
+        STA a15B1
+        STA a15B2
+        STA a15BD
+        STA a15BE
+        LDA a0315    ;IRQ
+        STA a15C1
+        STA a15C2
+        STA a15CD
+        STA a15CE
+        LDA a0316
+        STA a11B1
+        STA a11B2
+        STA a11BD
+        STA a11BE
+        LDA a0317
+        STA a11C1
+        STA a11C2
+        STA a11CD
+        STA a11CE
+        RTS
+        LDA #$15     ;#%00010101
+        STA a1245
+        STA a1246
+        STA a1247
+        STA a1248
+        STA a1249
+        STA a124A
+        STA a124B
+        LDA #$55     ;#%01010101
+        STA a1645
+        STA a1646
+        STA a1647
+        STA a1648
+        STA a1649
+        STA a164A
+        STA a164B
+        STA a1255
+        STA a1256
+        STA a1257
+        STA a1258
+        STA a1259
+        STA a125A
+        STA a125B
+        LDA #$54     ;#%01010100
+        STA a1655
+        STA a1656
+        STA a1657
+        STA a1658
+        STA a1659
+        STA a165A
+        STA a165B
+        RTS
+        LDA #$1F     ;#%00011111
+        STA a1245
+        STA a1247
+        STA a1249
+        STA a124B
+        LDA #$17     ;#%00010111
+        STA a1246
+        STA a1248
+        STA a124A
+        LDA #$7F     ;#%01111111
+        STA a1645
+        STA a1647
+        STA a1649
+        STA a164B
+        LDA #$5F     ;#%01011111
+        STA a1646
+        STA a1648
+        STA a164A
+        LDA #$FD     ;#%11111101
+        STA a1255
+        STA a1256
+        STA a1257
+        STA a1258
+        STA a1259
+        STA a125A
+        STA a125B
+        LDA #$F4     ;#%11110100
+        STA a1655
+        STA a1656
+        STA a1657
+        STA a1658
+        STA a1659
+        STA a165A
+        STA a165B
+        RTS
+        LDA a1614
+        STA a1615
+        LDA a1214
+        STA a1215
+        LDA a1624
+        STA a1625
+        LDA a1224
+        STA a1225
+        LDA a1613
+        STA a1614
+        LDA a1213
+        STA a1214
+        LDA a1623
+        STA a1624
+        LDA a1223
+        STA a1224
+        LDA a1612
+        STA a1613
+        LDA a1212
+        STA a1213
+        LDA a1622
+        STA a1623
+        LDA a1222
+        STA a1223
+        LDA a1611
+        STA a1612
+        LDA a1211
+        STA a1212
+        LDA a1621
+        STA a1622
+        LDA a1221
+        STA a1222
+        LDA a1610
+        STA a1611
+        LDA a1210
+        STA a1211
+        LDA a1620
+        STA a1621
+        LDA a1220
+        STA a1221
+        LDA a1630
+        STA a1620
+        LDA a1631
+        STA a1621
+        LDA a1230
+        STA a1210
+        LDA a1231
+        STA a1211
+        RTS
+        LDA a1611
+        STA a1610
+        LDA a1211
+        STA a1210
+        LDA a1621
+        STA a1620
+        LDA a1221
+        STA a1220
+        LDA a1612
+        STA a1611
+        LDA a1212
+        STA a1211
+        LDA a1622
+        STA a1621
+        LDA a1222
+        STA a1221
+        LDA a1613
+        STA a1612
+        LDA a1213
+        STA a1212
+        LDA a1623
+        STA a1622
+        LDA a1223
+        STA a1222
+        LDA a1614
+        STA a1613
+        LDA a1214
+        STA a1213
+        LDA a1624
+        STA a1623
+        LDA a1224
+        STA a1223
+        LDA a1615
+        STA a1614
+        LDA a1215
+        STA a1214
+        LDA a1625
+        STA a1624
+        LDA a1225
+        STA a1224
+        LDA a1630
+        STA a1620
+        LDA a1631
+        STA a1621
+        LDA a1230
+        STA a1210
+        LDA a1231
+        STA a1211
+        RTS
+s2224   INC a0352
+        LDX #$00     ;#%00000000
+        LDA a0352
+        CMP a0351
+        TXA
+        BCS b2235
+        LDA #$01     ;#%00000001
+        RTS
+b2235   STA a0352
+        INC a0345
+        BNE b2240
+        INC a0346
+b2240   LDA a034D
+        BEQ b224F
+        LDA a0345
+        AND #$03     ;#%00000011
+        BEQ b224F
+        LDA #$01     ;#%00000001
+        RTS
+b224F   LDA a033E
+        LDY #$0A     ;#%00001010
+        JSR eA12A
+        STA a0111
+        LDA #$01     ;#%00000001
+        STA a0355
+        LDX #$00     ;#%00000000
+        LDA a0111
+        CMP a0131
+        BEQ b226C
+        JMP j2395
+
+b226C   LDA a0356
+        CMP #$02     ;#%00000010
+        BNE b2276
+        JMP j2395
+
+b2276   LDA a0356
+        BEQ b228A
+        LDA #$02     ;#%00000010
+        CLC
+        ADC a0351
+        STA a0351
+        LDA #$02     ;#%00000010
+        STA a0356
+        TXA
+b228A   STA a0345
+        STA a0346
+        STA a034F
+        STA a034D
+        STA a0131
+j2299   LDA a034F
+        ASL
+        BCC b22A1
+        INX
+        CLC
+b22A1   ADC a0353
+        PHA
+        TXA
+        ADC a0354
+        TAX
+        PLA
+        JSR eA16B
+        STA a0A
+        STX a0B
+        LDY a034F
+        LDA f0348,Y
+        CLC
+        ADC a0A
+        LDX a0B
+        BCC b22C0
+        INX
+b22C0   STA a0A
+        STX a0B
+        LDY #$00     ;#%00000000
+        LDA (p0A),Y
+        STA a0350
+        CMP #$FD     ;#%11111101
+        BNE b22D2
+        JMP j2386
+
+b22D2   LDA a0350
+        BNE b22E4
+        LDY a034F
+        STA f0348,Y
+        TAX
+        STA a0355
+        JMP j2299
+
+b22E4   LDA a0350
+        CMP #$FF     ;#%11111111
+        BNE b230B
+        LDA #$01     ;#%00000001
+        STA a034D
+        LDA #$48     ;#%01001000
+        LDX #$03     ;#%00000011
+        CLC
+        ADC a034F
+        BCC b22FB
+        INX
+b22FB   STA a0A
+        STX a0B
+        LDX #$00     ;#%00000000
+        LDA #$01     ;#%00000001
+        CLC
+        ADC (p0A),Y
+        STA (p0A),Y
+        JMP j2299
+
+b230B   LDA a0350
+        CMP #$FE     ;#%11111110
+        BNE b2330
+        INC a034E
+        LDA #$48     ;#%01001000
+        LDX #$03     ;#%00000011
+        CLC
+        ADC a034F
+        BCC b2320
+        INX
+b2320   STA a0A
+        STX a0B
+        LDX #$00     ;#%00000000
+        LDA #$01     ;#%00000001
+        CLC
+        ADC (p0A),Y
+        STA (p0A),Y
+        JMP j2299
+
+b2330   LDA a0350
+        CMP #$FC     ;#%11111100
+        BNE b2357
+        LDA #$01     ;#%00000001
+        STA a034E
+        LDA #$48     ;#%01001000
+        LDX #$03     ;#%00000011
+        CLC
+        ADC a034F
+        BCC b2347
+        INX
+b2347   STA a0A
+        STX a0B
+        LDX #$00     ;#%00000000
+        LDA #$01     ;#%00000001
+        CLC
+        ADC (p0A),Y
+        STA (p0A),Y
+        JMP j2299
+
+b2357   LDA #$48     ;#%01001000
+        LDX #$03     ;#%00000011
+        CLC
+        ADC a034F
+        BCC b2362
+        INX
+b2362   STA a0A
+        STX a0B
+        LDA #$01     ;#%00000001
+        CLC
+        ADC (p0A),Y
+        STA (p0A),Y
+        LDA #$29     ;#%00101001
+        LDX #$01     ;#%00000001
+        CLC
+        ADC a034F
+        BCC b2378
+        INX
+b2378   STA a0A
+        STX a0B
+        LDY a0350
+        LDA fA03D,Y
+        LDY #$00     ;#%00000000
+        STA (p0A),Y
+j2386   INC a034F
+        LDX #$00     ;#%00000000
+        LDA a034F
+        CMP #$03     ;#%00000011
+        BCS j2395
+        JMP j2299
+
+j2395   LDA a0131
+        CMP a0111
+        BCS b23EB
+        INC a0131
+        LDA a900E
+        AND #$F0     ;#%11110000
+        STA a0A
+        LDY a0131
+        LDA f7E4E,Y
+        ORA a0A
+        STA a900E
+        LDA a0129
+        STA a900A
+        LDA a012A
+        CLC
+        ADC #$01     ;#%00000001
+        STA a900B
+        LDA a034E
+        AND #$01     ;#%00000001
+        BEQ b23D5
+        LDA a0131
+        CMP #$06     ;#%00000110
+        BCC b23D5
+        STX a900C
+        JMP j23F3
+
+b23D5   LDA a012B
+        SEC
+        SBC #$01     ;#%00000001
+        STA a0A
+        LDA a0345
+        AND #$01     ;#%00000001
+        CLC
+        ADC a0A
+        STA a900C
+        JMP j23F3
+
+b23EB   LDA a900E
+        AND #$F0     ;#%11110000
+        STA a900E
+j23F3   LDA a0131
+        CMP #$FF     ;#%11111111
+        BNE b2407
+        LDA a033E
+        LDY #$0A     ;#%00001010
+        JSR eA12A
+        STA a0131
+        LDX #$00     ;#%00000000
+b2407   LDA a0355
+        RTS
+s240B   LDA a011F
+        AND #$0F     ;#%00001111
+        STA a011F
+        LDA #$10     ;#%00010000
+        STA a0111
+        LDA a010D
+        CMP #$01     ;#%00000001
+        BNE b242D
+        LDA a0158
+        CLC
+        ADC #$02     ;#%00000010
+        STA a0120
+        LDA #$0F     ;#%00001111
+        STA a011F
+b242D   LDA a0120
+        CMP #$01     ;#%00000001
+        BNE b2439
+        LDA #$20     ;#%00100000
+        JMP j2476
+
+b2439   LDA a0120
+        CMP #$02     ;#%00000010
+        BNE b2445
+        LDA #$00     ;#%00000000
+        JMP j2476
+
+b2445   LDA a0120
+        CMP #$03     ;#%00000011
+        BNE b2451
+        LDA #$10     ;#%00010000
+        JMP j2476
+
+b2451   LDA a0120
+        CMP #$04     ;#%00000100
+        BEQ b2474
+        CMP #$05     ;#%00000101
+        BNE b2461
+        LDA #$00     ;#%00000000
+        JMP j2476
+
+b2461   LDA a0120
+        CMP #$06     ;#%00000110
+        BNE b246D
+        LDA #$20     ;#%00100000
+        JMP j2476
+
+b246D   LDA a0120
+        CMP #$07     ;#%00000111
+        BNE b2479
+b2474   LDA #$30     ;#%00110000
+j2476   STA a0111
+b2479   LDA a0180
+        CLC
+        ADC a0111
+        STA a0111
+        STA a0317
+        LDA #$0F     ;#%00001111
+        SEC
+        SBC a011F
+        STA a0318    ;NMI
+        LDA a0158
+        BNE b249A
+        JSR e4000
+        JMP j249D
+
+b249A   JSR eA7AD
+j249D   LDA a0158
+        BEQ b24A5
+        JMP eA9BC
+
+b24A5   JMP eA8B4
+
+s24A8   LDA a0340
+        STA a0314    ;IRQ
+        JSR s2000
+        LDA #$00     ;#%00000000
+        STA a9002
+        LDY #$01     ;#%00000001
+        LDA (p02),Y
+        LDX #$00     ;#%00000000
+        AND #$01     ;#%00000001
+        LDY #$EC     ;#%11101100
+        JSR eA12A
+        STA a9005
+        LDA #$00     ;#%00000000
+        STA a0134
+        STA a0111
+        LDA a0340
+        SEC
+        SBC a033F
+        STA a0A
+        LDA #$00     ;#%00000000
+        STA a0B
+        LDA #$FE     ;#%11111110
+        CLC
+        ADC a0A
+        PHA
+        LDA #$FF     ;#%11111111
+        ADC a0B
+        PLA
+        CLC
+        ADC a011E
+        STA a0114
+        LDY #$02     ;#%00000010
+        LDA (p02),Y
+        BEQ b24FF
+        LDA a033C
+        STA a9000
+        LDA a0114
+        JMP j2502
+
+b24FF   LDA a011E
+j2502   STA a0113
+        LDA #$00     ;#%00000000
+        STA a0173
+        STA a014F
+j250D   INC a0173
+        DEY
+        LDA (p02),Y
+        LDX #$00     ;#%00000000
+        AND #$FE     ;#%11111110
+        CMP #$FE     ;#%11111110
+        BEQ b252F
+        JSR s240B
+        LDY #$02     ;#%00000010
+        LDA (p02),Y
+        BNE b252A
+        INC a011F
+        JMP j252D
+
+b252A   DEC a011F
+j252D   LDX #$00     ;#%00000000
+b252F   LDA a033F
+        CLC
+        ADC a0113
+        BCC b2539
+        INX
+b2539   SEC
+        SBC a011E
+        STA a0314    ;IRQ
+        TXA
+        SBC #$00     ;#%00000000
+        JSR s2000
+        LDY #$00     ;#%00000000
+        LDA (p02),Y
+        STA a9002
+        LDA a0113
+        AND #$03     ;#%00000011
+        CMP #$01     ;#%00000001
+        BNE b2575
+        LDA a900E
+        AND #$0F     ;#%00001111
+        STA a0116
+        LDA a0116
+        BEQ b2575
+        DEC a0116
+        LDA a900E
+        AND #$F0     ;#%11110000
+        STA a0A
+        LDA a0116
+        ORA a0A
+        STA a900E
+b2575   LDA a0340
+        STA a0314    ;IRQ
+        JSR s2000
+        LDA #$00     ;#%00000000
+        STA a9002
+        LDA a0173
+        CLC
+        ADC a014F
+        STA a014F
+        JMP j25B5
+
+b2590   LDA a014F
+        SEC
+        SBC #$14     ;#%00010100
+        STA a014F
+        LDY #$02     ;#%00000010
+        LDA (p02),Y
+        BEQ b25AA
+        LDA a0113
+        BEQ j25B5
+        DEC a0113
+        JMP j25B5
+
+b25AA   LDA a0114
+        CMP a0113
+        BEQ j25B5
+        INC a0113
+j25B5   LDA a014F
+        CMP #$14     ;#%00010100
+        BCS b2590
+        LDA a0113
+        AND #$07     ;#%00000111
+        CLC
+        ADC a033D
+        STA a9001
+        LDY #$02     ;#%00000010
+        LDA (p02),Y
+        BEQ b25D6
+        LDA a0113
+        BEQ b25E3
+        JMP j250D
+
+b25D6   LDA a0114
+        CMP a0113
+        BEQ b25E1
+        JMP j250D
+
+b25E1   LDA #$00     ;#%00000000
+b25E3   STA a011E
+        JMP eA150
+
+s25E9   LDY #$00     ;#%00000000
+        LDA (p02),Y
+        CMP #$2E     ;#%00101110
+        BEQ b25FF
+        CMP #$2F     ;#%00101111
+        BEQ b25FF
+        CMP #$23     ;#%00100011
+        BEQ b25FF
+        LDX #$00     ;#%00000000
+        TXA
+        JMP eA133
+
+b25FF   LDX #$00     ;#%00000000
+        LDA #$01     ;#%00000001
+        JMP eA133
+
+s2606   INC a01B8
+        LDX #$00     ;#%00000000
+        LDA a01B8
+        CMP a010C
+        BCC b2616
+        STX a01B8
+b2616   LDA a010C
+        CMP #$0E     ;#%00001110
+        BEQ b2620
+        JMP j28C7
+
+b2620   LDA a01B8
+        AND #$01     ;#%00000001
+        BEQ b2628
+        RTS
+b2628   LDA a0100
+        STA a0114
+        LDA a0108
+        BNE b2688
+        LDA a01B8
+        BEQ b2639
+        RTS
+b2639   LDA #$82     ;#%10000010
+        STA a012A
+        LDA #$0A     ;#%00001010
+        STA a0131
+        STA a012E
+        LDA a0155
+        STA a0104
+        LDA a0128
+        CMP #$08     ;#%00001000
+        BNE b2670
+        LDA a0133
+        BPL b2659
+        DEX
+b2659   LDY #$1D     ;#%00011101
+        JSR eA12A
+        ASL
+        STA a0114
+        CMP #$C9     ;#%11001001
+        BCC b266B
+        LDA #$7E     ;#%01111110
+        STA a0114
+b266B   LDA #$01     ;#%00000001
+        JMP j26A5
+
+b2670   LDA a0133
+        ASL
+        STA a0114
+        LDA #$02     ;#%00000010
+        STA a0108
+        LDA a0133
+        ASL
+        BCC b26A8
+        STX a0114
+        JMP b26A8
+
+b2688   LDA a0108
+        CMP #$01     ;#%00000001
+        BNE b269A
+        DEC a0114
+        LDA a0114
+        BNE b26A8
+        JMP j26A5
+
+b269A   INC a0114
+        LDA a0114
+        CMP #$7E     ;#%01111110
+        BCC b26A8
+        TXA
+j26A5   STA a0108
+b26A8   LDA a0114
+        STA a0100
+        LDA a0104
+        STA a0116
+        LDA a0116
+        JSR eA2CD
+        LDA a0132
+        BPL b26C1
+        LDX #$FF     ;#%11111111
+b26C1   JSR eA314
+        STA a014F
+        INC a014F
+        LDA a0114
+        LDX #$00     ;#%00000000
+        AND #$01     ;#%00000001
+        LDY #$2E     ;#%00101110
+        JSR eA12A
+        STA a0150
+        LDA a014F
+        CMP #$0C     ;#%00001100
+        BCC b26E5
+        LDA #$00     ;#%00000000
+        STA a014F
+b26E5   LDA a0114
+        LSR
+        STA a0114
+        LDX #$FF     ;#%11111111
+        TXA
+        CLC
+        ADC a0114
+        BCC b26F6
+        INX
+b26F6   JSR eA2CF
+        LDX #$00     ;#%00000000
+        LDA a0133
+        BPL b2701
+        DEX
+b2701   JSR eA314
+        STA a014E
+        LDX #$1A     ;#%00011010
+        LDA #$3E     ;#%00111110
+        CLC
+        ADC a0114
+        BCC b2712
+        INX
+b2712   JSR eA2CF
+        LDA a0116
+        JSR eA2CD
+        LDA #$3F     ;#%00111111
+        JSR eA21F
+        JSR eA067
+        STA a0117
+        STX a0118
+        LDA a0114
+        JSR eA2CD
+        LDA a0133
+        BPL b2736
+        LDX #$FF     ;#%11111111
+b2736   JSR eA314
+        STA a0A
+        STX a0B
+        LDA #$00     ;#%00000000
+        CLC
+        ADC a0A
+        PHA
+        LDA #$18     ;#%00011000
+        ADC a0B
+        TAX
+        PLA
+        JSR eA2CF
+        LDA a0116
+        JSR eA2CD
+        LDA a0132
+        BPL b2759
+        LDX #$FF     ;#%11111111
+b2759   JSR eA314
+        JSR eA2CF
+        LDA a0341
+        JSR eA21F
+        JSR eA067
+        STA a0119
+        STX a011A
+        LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDY #$00     ;#%00000000
+        LDA (p0A),Y
+        JSR eA2B9
+        JSR s25E9
+        TAX
+        BEQ b27AA
+        LDA a0108
+        BEQ b279A
+        LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDA a0150
+        JMP j27A6
+
+b279A   LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDA #$23     ;#%00100011
+j27A6   LDY #$00     ;#%00000000
+        STA (p0A),Y
+b27AA   LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDY #$01     ;#%00000001
+        LDA (p0A),Y
+        JSR eA2B9
+        JSR s25E9
+        TAX
+        BEQ b27D3
+        LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDA #$23     ;#%00100011
+        LDY #$01     ;#%00000001
+        STA (p0A),Y
+        LDA #$00     ;#%00000000
+b27D3   CLC
+        ADC a0117
+        STA a0A
+        LDA #$FF     ;#%11111111
+        ADC a0118
+        STA a0B
+        LDY #$FF     ;#%11111111
+        LDA (p0A),Y
+        JSR eA2B9
+        JSR s25E9
+        TAX
+        BEQ b2808
+        LDA a0117
+        LDX a0118
+        JSR eA2CF
+        LDA #$23     ;#%00100011
+        LDY #$01     ;#%00000001
+        CLC
+        PHA
+        LDA #$FF     ;#%11111111
+        ADC (p02),Y
+        STA (p02),Y
+        PLA
+        LDY #$FF     ;#%11111111
+        JSR eA2FC
+b2808   LDA a014F
+        BNE b280E
+        RTS
+b280E   LDA a014E
+        CMP a0341
+        BCS b284D
+        LDA #$00     ;#%00000000
+        CLC
+        ADC a0119
+        STA a0A
+        LDA #$FF     ;#%11111111
+        ADC a011A
+        STA a0B
+        LDY #$FF     ;#%11111111
+        LDA (p0A),Y
+        JSR eA2B9
+        JSR s25E9
+        TAX
+        BEQ b284D
+        LDA a0119
+        LDX a011A
+        JSR eA2CF
+        LDA #$23     ;#%00100011
+        LDY #$01     ;#%00000001
+        CLC
+        PHA
+        LDA #$FF     ;#%11111111
+        ADC (p02),Y
+        STA (p02),Y
+        PLA
+        LDY #$FF     ;#%11111111
+        JSR eA2FC
+b284D   INC a014E
+        LDA a014E
+        CMP a0341
+        BCS b2894
+        LDA a0119
+        STA a0A
+        LDA a011A
+        STA a0B
+        LDY #$00     ;#%00000000
+        LDA (p0A),Y
+        JSR eA2B9
+        JSR s25E9
+        TAX
+        BEQ b2894
+        LDA a0108
+        BEQ b2884
+        LDA a0119
+        STA a0A
+        LDA a011A
+        STA a0B
+        LDA a0150
+        JMP j2890
+
+b2884   LDA a0119
+        STA a0A
+        LDA a011A
+        STA a0B
+        LDA #$23     ;#%00100011
+j2890   LDY #$00     ;#%00000000
+        STA (p0A),Y
+b2894   INC a014E
+        LDA a014E
+        CMP a0341
+        BCS b28C6
+        LDA a0119
+        STA a0A
+        LDA a011A
+        STA a0B
+        LDY #$01     ;#%00000001
+        LDA (p0A),Y
+        JSR eA2B9
+        JSR s25E9
+        TAX
+        BEQ b28C6
+        LDA a0119
+        STA a0A
+        LDA a011A
+        STA a0B
+        LDA #$23     ;#%00100011
+        LDY #$01     ;#%00000001
+        STA (p0A),Y
+b28C6   RTS
+j28C7   LDY a01B8
+        LDA a0100,Y
+        STA a0114
+        LDA a0114
+        BNE b28D6
+        RTS
+b28D6   LDY a01B8
+        LDA a0104,Y
+        STA a0116
+        LDA a0114
+        LDX #$00     ;#%00000000
+        AND #$03     ;#%00000011
+        JSR eA272
+        STA a0113
+        LDA a0116
+        JSR eA2CD
+        LDA a0132
+        BPL b28F9
+        LDX #$FF     ;#%11111111
+b28F9   JSR eA314
+        STA a014F
+        INC a014F
+        LDA a014F
+        CMP #$0C     ;#%00001100
+        BCC b290E
+        LDA #$00     ;#%00000000
+        STA a014F
+b290E   LDA a0114
+        LSR
+        LSR
+        STA a0114
+        LDA a0114
+        JSR eA2CD
+        LDA a0133
+        BPL b2923
+        LDX #$FF     ;#%11111111
+b2923   JSR eA314
+        STA a014E
+        LDX #$1A     ;#%00011010
+        LDA #$3E     ;#%00111110
+        CLC
+        ADC a0114
+        BCC b2934
+        INX
+b2934   JSR eA2CF
+        LDA a0116
+        JSR eA2CD
+        LDA #$3F     ;#%00111111
+        JSR eA21F
+        JSR eA067
+        STA a0117
+        STX a0118
+        LDA a0114
+        JSR eA2CD
+        LDA a0133
+        BPL b2958
+        LDX #$FF     ;#%11111111
+b2958   JSR eA314
+        STA a0A
+        STX a0B
+        LDA #$00     ;#%00000000
+        CLC
+        ADC a0A
+        PHA
+        LDA #$18     ;#%00011000
+        ADC a0B
+        TAX
+        PLA
+        JSR eA2CF
+        LDA a0116
+        JSR eA2CD
+        LDA a0132
+        BPL b297B
+        LDX #$FF     ;#%11111111
+b297B   JSR eA314
+        JSR eA2CF
+        LDA a0341
+        JSR eA21F
+        JSR eA067
+        STA a0119
+        STX a011A
+        LDA #$2E     ;#%00101110
+        CLC
+        ADC a0113
+        STA a0113
+        LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDA a0113
+        LDY #$00     ;#%00000000
+        STA (p0A),Y
+        LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDA a0113
+        CLC
+        ADC #$01     ;#%00000001
+        INY
+        STA (p0A),Y
+        LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDA a0113
+        CLC
+        ADC #$02     ;#%00000010
+        INY
+        STA (p0A),Y
+        LDA a014F
+        BNE b29D8
+        JMP j2A65
+
+b29D8   LDA a014E
+        CMP a0341
+        BCS b2A01
+        LDA a0119
+        STA a0A
+        LDA a011A
+        STA a0B
+        LDY #$00     ;#%00000000
+        LDA (p0A),Y
+        CMP #$3A     ;#%00111010
+        BCS b2A01
+        LDA a0119
+        STA a0A
+        LDA a011A
+        STA a0B
+        LDA a0113
+        STA (p0A),Y
+b2A01   INC a014E
+        LDA a014E
+        CMP a0341
+        BCS b2A30
+        LDA a0119
+        STA a0A
+        LDA a011A
+        STA a0B
+        LDY #$01     ;#%00000001
+        LDA (p0A),Y
+        CMP #$3A     ;#%00111010
+        BCS b2A30
+        LDA a0119
+        STA a0A
+        LDA a011A
+        STA a0B
+        LDA a0113
+        CLC
+        ADC #$01     ;#%00000001
+        STA (p0A),Y
+b2A30   INC a014E
+        LDA a014E
+        CMP a0341
+        BCS b2A5F
+f2A3B   LDA a0119
+f2A3E   STA a0A
+        LDA a011A
+        STA a0B
+        LDY #$02     ;#%00000010
+        LDA (p0A),Y
+        CMP #$3A     ;#%00111010
+        BCS b2A5F
+a2A4E   =*+$01
+        LDA a0119
+        STA a0A
+a2A53   =*+$01
+        LDA a011A
+a2A55   STA a0B
+        LDA a0113
+        CLC
+        ADC #$02     ;#%00000010
+        STA (p0A),Y
+b2A5F   DEC a014E
+        DEC a014E
+j2A65   LDY a01B8
+        LDA a0100,Y
+        AND #$03     ;#%00000011
+        STA a0114
+        LDY a01B8
+        LDA a0108,Y
+        BEQ b2A7B
+        JMP j2B3D
+
+b2A7B   LDA #$00     ;#%00000000
+        LDX #$01     ;#%00000001
+        CLC
+        ADC a01B8
+        BCC b2A86
+        INX
+b2A86   STA a0A
+        STX a0B
+        LDY #$00     ;#%00000000
+        LDA #$01     ;#%00000001
+        CLC
+        ADC (p0A),Y
+        STA (p0A),Y
+        LDA a0114
+        BEQ b2A9B
+        JMP j2BE3
+
+b2A9B   DEC a014E
+        LDX #$FF     ;#%11111111
+        TXA
+        CLC
+        ADC a0117
+        STA a0A
+        TXA
+        ADC a0118
+        STA a0B
+        LDA (p0A),Y
+        CMP #$3A     ;#%00111010
+        BCS b2ACE
+        LDA a0117
+        LDX a0118
+        JSR eA2CF
+        LDA #$23     ;#%00100011
+        LDY #$01     ;#%00000001
+        CLC
+        PHA
+        LDA #$FF     ;#%11111111
+        ADC (p02),Y
+        STA (p02),Y
+        PLA
+        LDY #$FF     ;#%11111111
+        JSR eA2FC
+b2ACE   LDA a014F
+        BEQ b2B0D
+        LDA a014E
+        CMP a0341
+        BCS b2B0D
+        LDX #$FF     ;#%11111111
+        TXA
+        CLC
+        ADC a0119
+        STA a0A
+        TXA
+        ADC a011A
+        STA a0B
+        LDY #$00     ;#%00000000
+        LDA (p0A),Y
+        CMP #$3A     ;#%00111010
+        BCS b2B0D
+        LDA a0119
+        LDX a011A
+        JSR eA2CF
+        LDA #$23     ;#%00100011
+        LDY #$01     ;#%00000001
+        CLC
+        PHA
+        LDA #$FF     ;#%11111111
+        ADC (p02),Y
+        STA (p02),Y
+        PLA
+        LDY #$FF     ;#%11111111
+        JSR eA2FC
+b2B0D   LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDY #$41     ;#%01000001
+        LDA (p0A),Y
+        CMP #$23     ;#%00100011
+        BEQ b2B34
+        LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDY #$03     ;#%00000011
+        LDA (p0A),Y
+        CMP #$23     ;#%00100011
+        BNE b2B34
+        JMP j2BF3
+
+b2B34   LDY a01B8
+        LDA #$01     ;#%00000001
+        STA a0108,Y
+        RTS
+j2B3D   LDA #$00     ;#%00000000
+        LDX #$01     ;#%00000001
+        CLC
+        ADC a01B8
+        BCC b2B48
+        INX
+b2B48   STA a0A
+        STX a0B
+        LDY #$00     ;#%00000000
+        LDA (p0A),Y
+        SEC
+        SBC #$01     ;#%00000001
+        STA (p0A),Y
+        LDA a0114
+        CMP #$03     ;#%00000011
+        BEQ b2B5F
+        JMP j2BE3
+
+b2B5F   CLC
+        ADC a014E
+        STA a014E
+        LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDY #$03     ;#%00000011
+        LDA (p0A),Y
+        CMP #$3A     ;#%00111010
+        BCS b2B86
+        LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDA #$23     ;#%00100011
+        STA (p0A),Y
+b2B86   LDA a014F
+        BEQ b2BB1
+        LDA a014E
+        CMP a0341
+        BCS b2BB1
+        LDA a0119
+        STA a0A
+        LDA a011A
+        STA a0B
+        LDA (p0A),Y
+        CMP #$3A     ;#%00111010
+        BCS b2BB1
+        LDA a0119
+        STA a0A
+        LDA a011A
+        STA a0B
+        LDA #$23     ;#%00100011
+        STA (p0A),Y
+b2BB1   LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDY #$3F     ;#%00111111
+        LDA (p0A),Y
+        CMP #$23     ;#%00100011
+        BEQ b2BDA
+        LDX #$FF     ;#%11111111
+        TXA
+        CLC
+        ADC a0117
+        STA a0A
+        TXA
+        ADC a0118
+        STA a0B
+        LDY #$00     ;#%00000000
+        LDA (p0A),Y
+        CMP #$23     ;#%00100011
+        BEQ j2BF3
+b2BDA   LDY a01B8
+        LDA #$00     ;#%00000000
+        STA a0108,Y
+        RTS
+j2BE3   LDY a01B8
+        LDA f01B9,Y
+        STA a0111
+        CMP #$03     ;#%00000011
+        BNE b2C47
+        JMP j2C07
+
+j2BF3   LDY a01B8
+        LDA f01B9,Y
+        STA a0111
+        CMP #$02     ;#%00000010
+        BEQ j2C07
+        LDA a0111
+        CMP #$03     ;#%00000011
+        BNE b2C13
+j2C07   LDY a01B8
+        LDA a0104,Y
+        CMP a0155
+        JMP j2C18
+
+b2C13   LDA a0111
+        CMP #$01     ;#%00000001
+j2C18   BNE b2C47
+        LDA a0121
+        JSR eA2CD
+        LDY a01B8
+        LDA a0100,Y
+        JSR eA0EE
+        BCC b2C35
+        BEQ b2C35
+        LDY a01B8
+        LDA #$00     ;#%00000000
+        JMP j2C3A
+
+b2C35   LDY a01B8
+        LDA #$01     ;#%00000001
+j2C3A   STA a0108,Y
+        LDA a0111
+        CMP #$03     ;#%00000011
+        BNE b2C47
+        DEC a01B8
+b2C47   RTS
+s2C48   LDY #$04     ;#%00000100
+        LDA (p02),Y
+        JSR eA2B9
+        LDY #$04     ;#%00000100
+        LDA (p02),Y
+        JSR eA2B9
+        LDY #$04     ;#%00000100
+        LDA (p02),Y
+        JSR eA2B9
+        LDY #$04     ;#%00000100
+        LDA (p02),Y
+        JSR eA2B9
+        LDY #$04     ;#%00000100
+        LDA (p02),Y
+        AND #$7F     ;#%01111111
+        JSR eA2B9
+        JSR eB8F8
+        LDY #$00     ;#%00000000
+        LDA (p02),Y
+        AND #$80     ;#%10000000
+        BEQ b2C9D
+        LDA #$10     ;#%00010000
+        JSR eA2B9
+        LDY #$04     ;#%00000100
+        LDA (p02),Y
+        CLC
+        ADC #$01     ;#%00000001
+        JSR eA2B9
+        LDA #$00     ;#%00000000
+        JSR eA2B9
+        LDY #$04     ;#%00000100
+        LDA (p02),Y
+        SEC
+        SBC #$01     ;#%00000001
+        JSR eA2B9
+        LDY #$06     ;#%00000110
+        LDA (p02),Y
+        JMP j2CCA
+
+b2C9D   LDA #$10     ;#%00010000
+        JSR eA2B9
+        LDY #$04     ;#%00000100
+        LDA (p02),Y
+        CLC
+        ADC #$01     ;#%00000001
+        JSR eA2B9
+        LDY #$04     ;#%00000100
+        LDA (p02),Y
+        CLC
+        ADC #$01     ;#%00000001
+        JSR eA2B9
+        LDY #$04     ;#%00000100
+        LDA (p02),Y
+        SEC
+        SBC #$01     ;#%00000001
+        JSR eA2B9
+        LDA #$17     ;#%00010111
+        SEC
+        LDY #$06     ;#%00000110
+        SBC (p02),Y
+        SEC
+        SBC #$01     ;#%00000001
+j2CCA   JSR eA2B9
+        JSR eB8F8
+        JMP eA15A
+
+s2CD3   LDA a01B2
+        AND #$03     ;#%00000011
+        CMP #$01     ;#%00000001
+        BNE b2CF5
+        LDY #$3F     ;#%00111111
+b2CDE   LDA f6F20,Y
+        STA f6250,Y
+        DEY
+        BPL b2CDE
+        LDY #$3F     ;#%00111111
+b2CE9   LDA f7070,Y
+        STA f63A0,Y
+        DEY
+        BPL b2CE9
+        JMP j2D0B
+
+b2CF5   LDY #$3F     ;#%00111111
+b2CF7   LDA f6F60,Y
+        STA f6250,Y
+        DEY
+        BPL b2CF7
+        LDY #$3F     ;#%00111111
+b2D02   LDA f70B0,Y
+        STA f63A0,Y
+        DEY
+        BPL b2D02
+j2D0B   LDA #$60     ;#%01100000
+        LDX #$A3     ;#%10100011
+        JSR eA2CF
+        JSR eBA9B
+        LDY #$11     ;#%00010001
+b2D17   LDA fA33C,Y
+        STA f00A0,Y
+        DEY
+        BPL b2D17
+        LDA a010C
+        CMP #$03     ;#%00000011
+        BCS b2D3C
+        LDA #$CD     ;#%11001101
+        LDX #$A3     ;#%10100011
+        JSR eA2CF
+        JSR eBA9B
+        LDY #$11     ;#%00010001
+b2D33   LDA fA34E,Y
+        STA f00A0,Y
+        DEY
+        BPL b2D33
+b2D3C   LDA a0133
+        ASL
+        LDX #$00     ;#%00000000
+        BCC b2D47
+        STX a0133
+b2D47   LDA a0133
+        BPL b2D4D
+        DEX
+b2D4D   JSR eA2CF
+        LDA #$3F     ;#%00111111
+        SEC
+        SBC a0341
+        JSR eA0EE
+        BCC b2D66
+        BEQ b2D66
+        LDA #$3F     ;#%00111111
+        SEC
+        SBC a0341
+        STA a0133
+b2D66   LDA #$00     ;#%00000000
+        STA a0111
+b2D6B   LDA a0111
+        JSR eA2CD
+        LDA a0341
+        JSR eA21F
+        STA a0A
+        STX a0B
+        LDA #$00     ;#%00000000
+        CLC
+        ADC a0A
+        PHA
+        LDA #$18     ;#%00011000
+        ADC a0B
+        TAX
+        PLA
+        JSR eA2CF
+        LDX #$00     ;#%00000000
+        LDA a0133
+        BPL b2D92
+        DEX
+b2D92   STA a0A
+        STX a0B
+        LDA #$3E     ;#%00111110
+        CLC
+        ADC a0A
+        PHA
+        LDA #$1A     ;#%00011010
+        ADC a0B
+        TAX
+        PLA
+        JSR eA2CF
+        LDX #$00     ;#%00000000
+        LDA a0132
+        BPL b2DAD
+        DEX
+b2DAD   CLC
+        ADC a0111
+        BCC b2DB4
+        INX
+b2DB4   JSR eA2CF
+        LDA #$3F     ;#%00111111
+        JSR eA21F
+        JSR eA067
+        JSR eA2CF
+        LDA a0341
+        LDX #$00     ;#%00000000
+        JSR eA181
+        INC a0111
+        LDA a0111
+        CMP #$0B     ;#%00001011
+        BNE b2D6B
+        LDX #$1A     ;#%00011010
+        LDA #$3E     ;#%00111110
+        CLC
+        ADC a0154
+        BCC b2DDF
+        INX
+b2DDF   JSR eA2CF
+        LDA a0155
+        JSR eA2CD
+        LDA #$3F     ;#%00111111
+        JSR eA21F
+        JSR eA067
+        STA a0126
+        STX a0127
+        LDX #$18     ;#%00011000
+        LDA #$00     ;#%00000000
+        CLC
+        ADC a0154
+        BCC b2E01
+        INX
+b2E01   JSR eA2CF
+        LDX #$00     ;#%00000000
+        LDA a0133
+        BPL b2E0C
+        DEX
+b2E0C   JSR eA314
+        JSR eA2CF
+        LDA a0155
+        JSR eA2CD
+        LDA a0132
+        BPL b2E1F
+        LDX #$FF     ;#%11111111
+b2E1F   JSR eA314
+        JSR eA2CF
+        LDA a0341
+        JSR eA21F
+        JSR eA067
+        STA a0124
+        STX a0125
+        LDA #$10     ;#%00010000
+        STA a0111
+        LDA a010D
+        CMP #$01     ;#%00000001
+        BNE b2E4E
+        LDA a0158
+        CLC
+        ADC #$02     ;#%00000010
+        STA a0120
+        LDA #$0F     ;#%00001111
+        STA a011F
+b2E4E   LDA a0120
+        CMP #$01     ;#%00000001
+        BNE b2E5A
+        LDA #$20     ;#%00100000
+        JMP j2E97
+
+b2E5A   LDA a0120
+        CMP #$02     ;#%00000010
+        BNE b2E66
+        LDA #$00     ;#%00000000
+        JMP j2E97
+
+b2E66   LDA a0120
+        CMP #$03     ;#%00000011
+        BNE b2E72
+        LDA #$10     ;#%00010000
+        JMP j2E97
+
+b2E72   LDA a0120
+        CMP #$04     ;#%00000100
+        BEQ b2E95
+        CMP #$05     ;#%00000101
+        BNE b2E82
+        LDA #$00     ;#%00000000
+        JMP j2E97
+
+b2E82   LDA a0120
+        CMP #$06     ;#%00000110
+        BNE b2E8E
+        LDA #$20     ;#%00100000
+        JMP j2E97
+
+b2E8E   LDA a0120
+        CMP #$07     ;#%00000111
+        BNE b2E9A
+b2E95   LDA #$30     ;#%00110000
+j2E97   STA a0111
+b2E9A   LDA a0180
+        CLC
+        ADC a0111
+        STA a0111
+        STA a0317
+        LDA #$0F     ;#%00001111
+        SEC
+        SBC a011F
+        STA a0318    ;NMI
+        LDA a0158
+        BNE b2EBB
+        JSR e4000
+        JMP j2EBE
+
+b2EBB   JSR eA7AD
+j2EBE   JSR eA9BC
+        JSR eA8B4
+        LDA #$04     ;#%00000100
+        STA a0314    ;IRQ
+        JSR eB066
+        JSR eB0B8
+        JSR s2606
+        LDA #$01     ;#%00000001
+        STA a016F
+        LDX #$94     ;#%10010100
+        LDA #$00     ;#%00000000
+        JSR eA2CF
+        LDA a01C3
+        JSR eA2CD
+        LDX #$01     ;#%00000001
+        LDA #$4A     ;#%01001010
+        JSR eA1CA
+        LDA a01C4
+        ASL
+        ASL 
+        ASL
+        ASL
+        STA a900E
+        LDA a01C5
+        ASL
+        ASL 
+        ASL
+        ASL
+        STA a900F
+        RTS
+        LDA #$00     ;#%00000000
+        STA a0108
+        STA a01B5
+        STA a01B8
+        LDA a01B3
+        STA a01B4
+        LDA a01C6
+        STA a01BE
+        LDA a01C7
+        STA a01BF
+b2F1D   LDA a01BE
+        STA a0A
+        LDA a01BF
+        STA a0B
+        LDY #$00     ;#%00000000
+        LDA (p0A),Y
+        CMP #$2A     ;#%00101010
+        BEQ b2F3A
+        INC a01BE
+        BNE b2F1D
+        INC a01BF
+        JMP b2F1D
+
+b2F3A   INC a01BE
+        BNE b2F42
+        INC a01BF
+b2F42   LDA (p02),Y
+        STA a01C2
+        LDA #$FF     ;#%11111111
+        STA a0123
+        LDA (p02),Y
+        LSR
+        LSR 
+        LSR
+        LSR
+        CMP #$80     ;#%10000000
+        ROR
+        STA a01C0
+        LDA (p02),Y
+        AND #$1F     ;#%00011111
+        STA (p02),Y
+        STA a01B2
+b2F61   LDA (p02),Y
+        BEQ b2F90
+        SEC
+        SBC #$01     ;#%00000001
+        STA (p02),Y
+b2F6A   LDA a01BE
+        STA a0A
+        LDA a01BF
+        STA a0B
+        LDA (p0A),Y
+        CMP #$FF     ;#%11111111
+        BEQ b2F85
+        INC a01BE
+        BNE b2F6A
+        INC a01BF
+        JMP b2F6A
+
+b2F85   INC a01BE
+        BNE b2F61
+        INC a01BF
+        JMP b2F61
+
+b2F90   LDY #$05     ;#%00000101
+        LDA #$18     ;#%00011000
+b2F94   STA f013E,Y
+        DEY
+        BPL b2F94
+        LDA #$FE     ;#%11111110
+        STA a0144
+        STA a0145
+        LDX #$1A     ;#%00011010
+        LDA #$3E     ;#%00111110
+        JSR eA2CF
+        LDA #$23     ;#%00100011
+        JSR eA2CD
+        LDX #$05     ;#%00000101
+        LDA #$A9     ;#%10101001
+        JSR eA1CA
+        LDY #$03     ;#%00000011
+        LDA #$00     ;#%00000000
+b2FB9   STA a0100,Y
+        DEY
+        BPL b2FB9
+        LDA #$00     ;#%00000000
+        STA a0111
+b2FC4   LDA a0111
+        JSR eA2CD
+        LDA #$3F     ;#%00111111
+        JSR eA21F
+        STA a0A
+        STX a0B
+        LDA #$7C     ;#%01111100
+        CLC
+        ADC a0A
+        STA a0A
+        LDA #$1A     ;#%00011010
+        ADC a0B
+        STA a0B
+        LDA #$10     ;#%00010000
+        LDY #$00     ;#%00000000
+        STA (p0A),Y
+        LDA a0111
+        JSR eA2CD
+        LDA #$3F     ;#%00111111
+        JSR eA21F
+        STA a0A
+        STX a0B
+        LDA #$3E     ;#%00111110
+        CLC
+        ADC a0A
+        STA a0A
+        LDA #$1A     ;#%00011010
+        ADC a0B
+        STA a0B
+        LDA #$13     ;#%00010011
+        LDY #$00     ;#%00000000
+        STA (p0A),Y
+        INC a0111
+        LDA a0111
+        CMP #$17     ;#%00010111
+        BNE b2FC4
+        LDX #$18     ;#%00011000
+        TYA
+        JSR eA2CF
+        LDX #$01     ;#%00000001
+        LDA #$4A     ;#%01001010
+        JSR eA1C2
+        LDA #$FB     ;#%11111011
+        STA a0132
+        LDA a01BE
+        STA a0A
+        LDA a01BF
+        STA a0B
+        LDY #$00     ;#%00000000
+        LDA (p0A),Y
+        AND #$3F     ;#%00111111
+        STA a010C
+        LDA a01BE
+        STA a0A
+        LDA a01BF
+        STA a0B
+        LDA (p0A),Y
+        LSR
+        LSR 
+        LSR
+        LSR 
+        LSR
+        LSR
+        STA a0111
+        ASL
+        ASL 
+        ASL
+        ASL 
+        ASL
+        ASL
+        STA a0180
+        LDA a0111
+        BNE b3069
+        LDA #<a010D  ;#%00001101
+        STA a01C3
+        LDA #>a010D  ;#%00000001
+        STA a01C4
+        LDA #$07     ;#%00000111
+        JMP j30A1
+
+b3069   LDA a0111
+        CMP #$01     ;#%00000001
+        BNE b307F
+        LDA #<p010B  ;#%00001011
+        STA a01C3
+        LDA #>p010B  ;#%00000001
+        STA a01C4
+        LDA #$0B     ;#%00001011
+        JMP j30A1
+
+b307F   LDA a0111
+        CMP #$02     ;#%00000010
+        BNE b3095
+        LDA #<p010A  ;#%00001010
+        STA a01C3
+        LDA #>p010A  ;#%00000001
+        STA a01C4
+        LDA #$08     ;#%00001000
+        JMP j30A1
+
+b3095   LDA #<p010E  ;#%00001110
+        STA a01C3
+        LDA #>p010E  ;#%00000001
+        STA a01C4
+        LDA #$04     ;#%00000100
+j30A1   STA a01C5
+        INC a01BE
+        BNE b30AC
+        INC a01BF
+b30AC   LDA a01BE
+        STA a0A
+        LDA a01BF
+        STA a0B
+        LDA (p0A),Y
+        STA a0111
+        LDA a01BE
+        STA a0A
+        LDA a01BF
+        STA a0B
+        INY
+        LDA (p0A),Y
+        STA a0114
+        LDA a01BE
+        STA a0A
+        LDA a01BF
+        STA a0B
+        INY
+        LDA (p0A),Y
+        STA a014E
+        LDA a01BE
+        STA a0A
+        LDA a01BF
+        STA a0B
+        INY
+        LDA (p0A),Y
+        STA a0116
+        LDA a01BE
+        STA a0A
+        LDA a01BF
+        STA a0B
+        INY
+        LDA (p0A),Y
+        STA a0150
+        LDA a01BE
+        STA a0A
+        LDA a01BF
+        STA a0B
+        INY
+        LDA (p0A),Y
+        STA a014F
+        LDA a01BE
+        STA a0A
+        LDA a01BF
+        STA a0B
+        INY
+        LDA (p0A),Y
+        STA a01C1
+        LDA a0111
+        CMP #$01     ;#%00000001
+        BNE b3148
+        LDA a0114
+        JSR eA2B9
+        LDA a014E
+        JSR eA2B9
+        LDA a0116
+        JSR eA2B9
+        LDA a0150
+        JSR eA2B9
+        LDA a014F
+        JSR eA2B9
+        JSR s2C48
+        LDA #$06     ;#%00000110
+        JMP j3691
+
+b3148   LDA a0111
+        CMP #$02     ;#%00000010
+        BNE b31C5
+        LDA a014F
+        CMP #$01     ;#%00000001
+        BEQ b31A0
+        LDA #$10     ;#%00010000
+        JSR eA2B9
+        LDA a014E
+        CLC
+        ADC #$01     ;#%00000001
+        JSR eA2B9
+        LDA a0116
+        JSR eA2B9
+        LDA a0150
+        SEC
+        SBC #$01     ;#%00000001
+        JSR eA2B9
+        LDA a014F
+        JSR eA2B9
+        JSR eB8F8
+        LDA a0114
+        JSR eA2B9
+        LDA a014E
+        JSR eA2B9
+        LDA a014F
+        CLC
+        ADC a0116
+        JSR eA2B9
+        LDA a0150
+        JSR eA2B9
+        LDA #$01     ;#%00000001
+        JSR eA2B9
+        JSR eB8F8
+b31A0   LDA a0114
+        JSR eA2B9
+        LDA a014E
+        JSR eA2B9
+        LDA a0116
+        JSR eA2B9
+        LDA a0150
+        JSR eA2B9
+        LDA #$01     ;#%00000001
+        JSR eA2B9
+        JSR eB8F8
+        LDA #$06     ;#%00000110
+        JMP j3691
+
+b31C5   LDA a0111
+        CMP #$03     ;#%00000011
+        BEQ b31D3
+        CMP #$0D     ;#%00001101
+        BEQ b31D3
+        JMP j325D
+
+b31D3   LDA a0150
+        SEC
+        SBC #$7F     ;#%01111111
+        STA a0150
+b31DC   LDX #$1A     ;#%00011010
+        LDA #$3E     ;#%00111110
+        CLC
+        ADC a0114
+        BCC b31E7
+        INX
+b31E7   JSR eA2CF
+        LDA a014E
+        JSR eA2CD
+        LDA #$3F     ;#%00111111
+        JSR eA21F
+        JSR eA067
+        STA a0117
+        STX a0118
+        LDA a0111
+        CMP #$03     ;#%00000011
+        BNE b3224
+        LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDA #$26     ;#%00100110
+        LDY #$00     ;#%00000000
+        STA (p0A),Y
+        LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDA #$27     ;#%00100111
+        JMP j3240
+
+b3224   LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDA #$24     ;#%00100100
+        LDY #$00     ;#%00000000
+        STA (p0A),Y
+        LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDA #$25     ;#%00100101
+j3240   INY
+        STA (p0A),Y
+        DEC a014E
+        DEC a0116
+        LDA a0150
+        CLC
+        ADC a0114
+        STA a0114
+        LDA a0116
+        BNE b31DC
+        LDA #$05     ;#%00000101
+        JMP j3691
+
+j325D   LDA a0111
+        CMP #$04     ;#%00000100
+        BNE b32A0
+j3264   CLC
+        ADC a01BE
+        STA a01BE
+        BCC b3270
+        INC a01BF
+b3270   LDA #$00     ;#%00000000
+        LDX #$01     ;#%00000001
+        CLC
+        ADC a01B8
+        BCC b327B
+        INX
+b327B   STA a0A
+        STX a0B
+        LDA a0114
+        ASL
+        ASL
+        LDY #$00     ;#%00000000
+        STA (p0A),Y
+        LDY a01B8
+        LDA a014E
+        STA a0104,Y
+        LDY a01B8
+        LDA a0116
+        STA f01B9,Y
+        INC a01B8
+        JMP j369D
+
+b32A0   LDA a0111
+        CMP #$05     ;#%00000101
+        BEQ b32AA
+        JMP j345B
+
+b32AA   LDY a0114
+        LDA a014E
+        STA f013E,Y
+        LDY a0114
+        LDA a0116
+        STA f0146,Y
+        LDA #$04     ;#%00000100
+        CLC
+        ADC a01BE
+        STA a01BE
+        BCC b32CA
+        INC a01BF
+b32CA   LDA a0114
+        CMP #$04     ;#%00000100
+        BCC b32F2
+        LDX #$00     ;#%00000000
+        LDA a0114
+        JSR eA0DE
+        CLC
+        ADC #$44     ;#%01000100
+        STA a0A
+        TXA
+        ADC #$01     ;#%00000001
+        STA a0B
+        LDA a0150
+        LDY #$00     ;#%00000000
+        STA (p0A),Y
+        INC a01BE
+        BNE b32F2
+        INC a01BF
+b32F2   LDA a0114
+        CMP a01C0
+        BNE b3372
+        CMP #$04     ;#%00000100
+        LDX #$00     ;#%00000000
+        BCC b332D
+        LDA a0114
+        JSR eA0DE
+        STA a0A
+        TXA
+        CLC
+        ADC #$01     ;#%00000001
+        STA a0B
+        LDY #$44     ;#%01000100
+        LDA (p0A),Y
+        STA a0121
+        LDX #$00     ;#%00000000
+        LDA a0121
+        LDY #$0E     ;#%00001110
+        JSR eA0E5
+        STA a0133
+        LDA a0121
+        ASL
+        ASL
+        STA a0121
+        JMP j3369
+
+b332D   LDA a0114
+        CMP #$02     ;#%00000010
+        BCS b334C
+        LDA #$02     ;#%00000010
+        STA a0121
+        STX a0133
+        LDA #$05     ;#%00000101
+        STA a0181
+        LDA #$08     ;#%00001000
+        STA a0128
+        JSR eB018
+        JMP j3369
+
+b334C   LDA a011D
+        LDY #$F0     ;#%11110000
+        JSR eA12A
+        STA a0121
+        LDA #$22     ;#%00100010
+        STA a0133
+        LDA #$FB     ;#%11111011
+        STA a0181
+        LDA #$04     ;#%00000100
+        STA a0128
+        JSR eAFCA
+j3369   LDA a014E
+        ASL
+        ASL 
+        ASL
+        STA a0122
+b3372   LDA a0114
+        CMP #$02     ;#%00000010
+        BCS b33E5
+        LDA a014E
+        JSR eA2CD
+        LDA #$3F     ;#%00111111
+        JSR eA21F
+        STA a0A
+        STX a0B
+        LDA #$FF     ;#%11111111
+        CLC
+        ADC a0A
+        PHA
+        LDA #$19     ;#%00011001
+        ADC a0B
+        TAX
+        PLA
+        STA a0117
+        STX a0118
+        STA a0A
+        STX a0B
+        LDA #$04     ;#%00000100
+        LDY #$00     ;#%00000000
+        STA (p0A),Y
+        LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDA #$23     ;#%00100011
+        LDY #$3F     ;#%00111111
+        STA (p0A),Y
+        LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDA #$03     ;#%00000011
+        LDY #$7E     ;#%01111110
+        STA (p0A),Y
+        LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDA #$02     ;#%00000010
+        INY
+        STA (p0A),Y
+        LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDA #$04     ;#%00000100
+        INY
+        STA (p0A),Y
+        JMP j369D
+
+b33E5   LDA a0114
+        CMP #$04     ;#%00000100
+        BCC b33EF
+        JMP j369D
+
+b33EF   LDA a014E
+        JSR eA2CD
+        LDA #$3F     ;#%00111111
+        JSR eA21F
+        STA a0A
+        STX a0B
+        LDA #$3D     ;#%00111101
+        CLC
+        ADC a0A
+        PHA
+        LDA #$1A     ;#%00011010
+        ADC a0B
+        TAX
+        PLA
+        STA a0117
+        STX a0118
+        STA a0A
+        STX a0B
+        LDA #$01     ;#%00000001
+        LDY #$00     ;#%00000000
+        STA (p0A),Y
+        LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDA #$23     ;#%00100011
+        LDY #$3F     ;#%00111111
+        STA (p0A),Y
+        LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDA #$01     ;#%00000001
+        LDY #$7C     ;#%01111100
+        STA (p0A),Y
+        LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDA #$03     ;#%00000011
+        INY
+        STA (p0A),Y
+        LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDA #$02     ;#%00000010
+        INY
+        STA (p0A),Y
+        JMP j369D
+
+j345B   LDA a0111
+        CMP #$06     ;#%00000110
+        BNE b34D3
+        LDA #$00     ;#%00000000
+        STA a0113
+        LDX #$1A     ;#%00011010
+        LDA #$3E     ;#%00111110
+        CLC
+        ADC a0114
+        BCC b3472
+        INX
+b3472   JSR eA2CF
+        LDA a014E
+        JSR eA2CD
+        LDA #$3F     ;#%00111111
+        JSR eA21F
+        JSR eA067
+        STA a0117
+        STX a0118
+b3489   LDY a0113
+        LDA f0182,Y
+        CMP a01B2
+        BNE b34B6
+        LDX #$00     ;#%00000000
+        LDA a0113
+        ASL
+        BCC b349E
+        INX
+        CLC
+b349E   ADC #$92     ;#%10010010
+        TAY
+        TXA
+        ADC #$01     ;#%00000001
+        TAX
+        TYA
+        JSR eA16B
+        CPX a0118
+        BNE b34B6
+        CMP a0117
+        BNE b34B6
+        JMP j368F
+
+b34B6   INC a0113
+        LDA a0113
+        CMP #$10     ;#%00010000
+        BNE b3489
+        LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDA #$28     ;#%00101000
+        LDY #$00     ;#%00000000
+        STA (p0A),Y
+        JMP j368F
+
+b34D3   LDA a0111
+        CMP #$07     ;#%00000111
+        BNE b350D
+b34DA   LDX #$1A     ;#%00011010
+        LDA #$3E     ;#%00111110
+        CLC
+        ADC a0114
+        BCC b34E5
+        INX
+b34E5   JSR eA2CF
+        LDA a014E
+        JSR eA2CD
+        LDA #$3F     ;#%00111111
+        JSR eA21F
+        JSR eA067
+        STA a0A
+        STX a0B
+        LDA #$23     ;#%00100011
+        LDY #$00     ;#%00000000
+        STA (p0A),Y
+        INC a0114
+        DEC a0116
+        BNE b34DA
+        LDA #$04     ;#%00000100
+        JMP j3691
+
+b350D   LDA a0111
+        CMP #$08     ;#%00001000
+        BNE b3572
+b3514   LDA a0114
+        JSR eA2B9
+        LDA a014E
+        JSR eA2B9
+        LDA a0116
+        JSR eA2B9
+        LDA a0150
+        JSR eA2B9
+        LDA #$01     ;#%00000001
+        JSR eA2B9
+        JSR eB8F8
+        LDA a01C1
+        BNE b3545
+        INC a014E
+        INC a014E
+        DEC a0150
+        DEC a0116
+b3545   LDA a01C1
+        CMP #$01     ;#%00000001
+        BNE b3552
+        DEC a0150
+        DEC a0116
+b3552   LDA a01C1
+        CMP #$02     ;#%00000010
+        BNE b3568
+        INC a014E
+        INC a014E
+        DEC a0150
+        DEC a0150
+        DEC a0116
+b3568   DEC a014F
+        BNE b3514
+        LDA #$07     ;#%00000111
+        JMP j3691
+
+b3572   LDA a0111
+        CMP #$09     ;#%00001001
+        BNE b35CD
+b3579   LDX #$1A     ;#%00011010
+        LDA #$3E     ;#%00111110
+        CLC
+        ADC a0114
+        BCC b3584
+        INX
+b3584   JSR eA2CF
+        LDA a014E
+        JSR eA2CD
+        LDA #$3F     ;#%00111111
+        JSR eA21F
+        JSR eA067
+        STA a0A
+        STX a0B
+        LDA #$29     ;#%00101001
+        LDY #$00     ;#%00000000
+        STA (p0A),Y
+        INC a014E
+        LDX #$1A     ;#%00011010
+        LDA #$3E     ;#%00111110
+        CLC
+        ADC a0114
+        BCC b35AD
+        INX
+b35AD   JSR eA2CF
+        LDA a014E
+        JSR eA2CD
+        LDA #$3F     ;#%00111111
+        JSR eA21F
+        JSR eA067
+        STA a0A
+        STX a0B
+        LDY #$00     ;#%00000000
+        LDA (p0A),Y
+        CMP #$23     ;#%00100011
+        BEQ b3579
+        JMP j368F
+
+b35CD   LDA a0111
+        CMP #$0A     ;#%00001010
+        BNE b35FA
+        LDA a0114
+        JSR eA2B9
+        LDA a014E
+        JSR eA2B9
+        LDA a0116
+        JSR eA2B9
+        LDA a0150
+        JSR eA2B9
+        LDA a014F
+        JSR eA2B9
+        JSR eB8F8
+        LDA #$06     ;#%00000110
+        JMP j3691
+
+b35FA   LDA a0111
+        CMP #$0B     ;#%00001011
+        BNE b3638
+j3601   LDA a0114
+        JSR eA2B9
+        LDA a014E
+        JSR eA2B9
+        LDA a0116
+        JSR eA2B9
+        LDA #$02     ;#%00000010
+        JSR eA2B9
+        LDA a014F
+        JSR eA2B9
+        JSR eB8F8
+        DEC a0150
+        BEQ b3633
+        LDA a01C1
+        CLC
+        ADC a014E
+        STA a014E
+        JMP j3601
+
+b3633   LDA #$07     ;#%00000111
+        JMP j3691
+
+b3638   LDA a0111
+        CMP #$0C     ;#%00001100
+        BNE b366A
+        LDA #$01     ;#%00000001
+        JSR eA2B9
+        LDA a0114
+        JSR eA2B9
+        LDA a014E
+        JSR eA2B9
+        LDA #$04     ;#%00000100
+        JSR eA2B9
+        LDA #$01     ;#%00000001
+        JSR eA2B9
+        JSR eB8F8
+        DEC a014E
+        LDA #$00     ;#%00000000
+        STA a0116
+        LDA #$03     ;#%00000011
+        JMP j3264
+
+b366A   LDA a0111
+        CMP #$0E     ;#%00001110
+b366F   BNE b366F
+        LDA #$21     ;#%00100001
+        JSR eA2B9
+        LDA a0114
+        JSR eA2B9
+        LDA a014E
+        JSR eA2B9
+        LDA #$02     ;#%00000010
+        JSR eA2B9
+        LDA #$01     ;#%00000001
+        JSR eA2B9
+        JSR eB8F8
+j368F   LDA #$03     ;#%00000011
+j3691   CLC
+        ADC a01BE
+        STA a01BE
+        BCC j369D
+        INC a01BF
+j369D   LDA a01BE
+        STA a0A
+        LDA a01BF
+        STA a0B
+        LDY #$00     ;#%00000000
+        LDA (p0A),Y
+        CMP #$FF     ;#%11111111
+        BEQ b36B2
+        JMP b30AC
+
+b36B2   LDA p010E
+        CMP #$07     ;#%00000111
+        BNE b3712
+        STY a0114
+b36BC   LDX #$1F     ;#%00011111
+        LDA #$A8     ;#%10101000
+        CLC
+        ADC a0114
+        BCC b36C7
+        INX
+b36C7   STA a0A
+        STX a0B
+        LDY #$00     ;#%00000000
+        LDA (p0A),Y
+        CMP #$23     ;#%00100011
+        BNE b3705
+        LDX #$1F     ;#%00011111
+        LDA #$A9     ;#%10101001
+        CLC
+        ADC a0114
+        BCC b36DE
+        INX
+b36DE   STA a0A
+        STX a0B
+        LDA (p0A),Y
+        CMP #$23     ;#%00100011
+        BNE b3705
+        LDA #$21     ;#%00100001
+        JSR eA2B9
+        LDA a0114
+        JSR eA2B9
+        LDA #$16     ;#%00010110
+        JSR eA2B9
+        LDA #$02     ;#%00000010
+        JSR eA2B9
+        LDA #$01     ;#%00000001
+        JSR eA2B9
+        JSR eB8F8
+b3705   LDA #$03     ;#%00000011
+        CLC
+        ADC a0114
+        STA a0114
+        CMP #$3D     ;#%00111101
+        BCC b36BC
+b3712   LDA a0121
+        LSR
+        LSR
+        STA a0154
+        LDA a0122
+        LSR
+        LSR 
+        LSR
+        STA a0155
+        LDX #$00     ;#%00000000
+        LDA a0154
+        LDY #$0E     ;#%00001110
+        JSR eA0E5
+        STA a0133
+        LDA a0155
+        SEC
+        SBC #$05     ;#%00000101
+        STA a0132
+        SEC
+        SBC #$0D     ;#%00001101
+        BVS b3740
+        EOR #$80     ;#%10000000
+b3740   BPL b3747
+        LDA #$0C     ;#%00001100
+        STA a0132
+b3747   LDA a0132
+        SEC
+        SBC #$01     ;#%00000001
+        BVC b3751
+        EOR #$80     ;#%10000000
+b3751   BPL b3758
+        LDA #$01     ;#%00000001
+        STA a0132
+b3758   JSR s2CD3
+        JMP eA133
+
+        LDA #$00     ;#%00000000
+        STA a0111
+        LDA a01C4
+        STA a0113
+        LDA a01C5
+        STA a0114
+        LDA #$00     ;#%00000000
+        STA a900B
+        STA a900C
+        STA a900D
+j377A   LDA a033F
+        STA a0314    ;IRQ
+        JSR s2000
+        LDA a0341
+        STA a9002
+        LDA #$1E     ;#%00011110
+        SEC
+        SBC a0111
+        JSR eA2CD
+        LDA a0111
+        AND #$07     ;#%00000111
+        JSR eA21F
+        LDY #$82     ;#%10000010
+        JSR eA12A
+        STA a900A
+        LDA a0111
+        CMP #$0A     ;#%00001010
+        BNE b37AE
+        LDA #$00     ;#%00000000
+        STA a0114
+b37AE   LDA a0111
+        BNE b37C4
+        LDX #$94     ;#%10010100
+        JSR eA2CF
+        LDA #$08     ;#%00001000
+        JSR eA2CD
+        LDX #$01     ;#%00000001
+        LDA #$4A     ;#%01001010
+        JSR eA1CA
+b37C4   LDA a0111
+        CMP #$14     ;#%00010100
+        BNE b37D0
+        LDA #$00     ;#%00000000
+        STA a0113
+b37D0   INC a0111
+        LDA a0340
+        STA a0314    ;IRQ
+        JSR s2000
+        LDA #$00     ;#%00000000
+        STA a9002
+        LDA a0113
+        ASL
+        ASL 
+        ASL
+        ASL
+        ORA #$06     ;#%00000110
+        STA a900E
+        LDA a0114
+        ASL
+        ASL 
+        ASL
+        ASL
+        STA a900F
+        LDA a0111
+        CMP #$1E     ;#%00011110
+        BEQ b3801
+        JMP j377A
+
+b3801   RTS
+        LDA #$00     ;#%00000000
+        STA a0111
+        STA a0113
+        STA a0114
+j380D   LDA a033F
+        STA a0314    ;IRQ
+        JSR s2000
+        LDA a0341
+        STA a9002
+        LDA a0111
+        JSR eA2CD
+        LDA a0111
+        AND #$07     ;#%00000111
+        JSR eA21F
+        LDY #$82     ;#%10000010
+        JSR eA12A
+        STA a900A
+        LDA a0111
+        CMP #$0A     ;#%00001010
+        BNE b383F
+        LDA a01C5
+        STA a0114
+b383F   LDA a0111
+        CMP #$14     ;#%00010100
+        BNE b385A
+        LDX #$94     ;#%10010100
+        LDA #$00     ;#%00000000
+        JSR eA2CF
+        LDA a01C3
+        JSR eA2CD
+        LDX #$01     ;#%00000001
+        LDA #$4A     ;#%01001010
+        JSR eA1CA
+b385A   LDA a0111
+        BNE b3865
+        LDA a01C4
+        STA a0113
+b3865   INC a0111
+        LDA a0340
+        STA a0314    ;IRQ
+        JSR s2000
+        LDA #$00     ;#%00000000
+        STA a9002
+        LDA a0113
+        ASL
+        ASL 
+        ASL
+        ASL
+        ORA #$06     ;#%00000110
+        STA a900E
+        LDA a0114
+        ASL
+        ASL 
+        ASL
+        ASL
+        STA a900F
+        LDA a0111
+        CMP #$1E     ;#%00011110
+        BEQ b3896
+        JMP j380D
+
+b3896   RTS
+s3897   LDA #$00     ;#%00000000
+        STA a0356
+        STA a0352
+        TAY
+        LDA (p02),Y
+        STA a0351
+        LDY #$02     ;#%00000010
+        JSR eA17A
+        STA a0353
+        STX a0354
+        LDA #$FF     ;#%11111111
+        STA a0131
+        LDA #$00     ;#%00000000
+        STA a0345
+        STA a0346
+        STA f0348
+        STA a0349
+        STA a034A
+        LDY #$03     ;#%00000011
+        LDA #$78     ;#%01111000
+b38CA   STA a0129,Y
+        DEY
+        BPL b38CA
+        LDA #$00     ;#%00000000
+        STA a900D
+        JMP eA150
+
+        LDA a0131
+        BEQ b3954
+        DEC a0131
+        LDA a0129
+        BNE b38F7
+        LDA a012A
+        BNE b38F7
+        LDA a012B
+        BNE b38F7
+        LDA a012C
+        BNE b38F7
+        STA a0131
+b38F7   LDA #$04     ;#%00000100
+        STA a0111
+b38FC   DEC a0111
+        LDY a0111
+        LDA f012D,Y
+        BEQ b3922
+        LDA #$2D     ;#%00101101
+        LDX #$01     ;#%00000001
+        CLC
+        ADC a0111
+        BCC b3912
+        INX
+b3912   STA a0A
+        STX a0B
+        LDY #$00     ;#%00000000
+        LDA (p0A),Y
+        SEC
+        SBC #$01     ;#%00000001
+        STA (p0A),Y
+        JMP j3928
+
+b3922   LDY a0111
+        STA a0129,Y
+j3928   LDA a0111
+        BNE b38FC
+        LDA a900E
+        AND #$F0     ;#%11110000
+        STA a0A
+        LDA a0131
+        ORA a0A
+        STA a900E
+        LDA a0129
+        STA a900A
+        LDA a012A
+        STA a900B
+        LDA a012B
+        STA a900C
+        LDA a012C
+        STA a900D
+b3954   RTS
+s3955   LDX #$18     ;#%00011000
+        LDA #$00     ;#%00000000
+        CLC
+        LDY #$01     ;#%00000001
+        ADC (p02),Y
+        BCC b3961
+        INX
+b3961   SEC
+        SBC a033E
+        PHA
+        TXA
+        SBC #$00     ;#%00000000
+        TAX
+        PLA
+        JSR eA2CF
+        LDY #$02     ;#%00000010
+        LDA (p02),Y
+        JSR eA2CD
+        LDA #$1D     ;#%00011101
+        JSR eA21F
+        JSR eA067
+        STA a0117
+        STX a0118
+b3983   LDY #$03     ;#%00000011
+        JSR eA17A
+        LDY #$00     ;#%00000000
+        JSR eA15F
+        STA a0136
+        SEC
+        SBC #$30     ;#%00110000
+        BVS b3997
+        EOR #$80     ;#%10000000
+b3997   BPL b39BC
+        LDA a0136
+        SEC
+        SBC #$41     ;#%01000001
+        BVC b39A3
+        EOR #$80     ;#%10000000
+b39A3   BPL b39BC
+        LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDX #$00     ;#%00000000
+        LDA a0136
+        BPL b39B7
+        DEX
+b39B7   LDY #$3C     ;#%00111100
+        JMP j39D0
+
+b39BC   LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDX #$00     ;#%00000000
+        LDA a0136
+        BPL b39CE
+        DEX
+b39CE   LDY #$10     ;#%00010000
+j39D0   JSR eA12A
+        LDY #$00     ;#%00000000
+        STA (p0A),Y
+        LDY #$02     ;#%00000010
+        LDX #$00     ;#%00000000
+        LDA #$01     ;#%00000001
+        JSR eA081
+        INC a0117
+        BNE b39E8
+        INC a0118
+b39E8   LDY #$03     ;#%00000011
+        JSR eA17A
+        STA a0A
+        STX a0B
+        LDY #$00     ;#%00000000
+        LDA (p0A),Y
+        CMP #$2A     ;#%00101010
+        BNE b3983
+        JMP eA155
+
+s39FC   LDA #$30     ;#%00110000
+        STA a035F
+        JMP j3A10
+
+b3A04   INC a035F
+        LDX #$27     ;#%00100111
+        LDA #$10     ;#%00010000
+        LDY #$03     ;#%00000011
+        JSR eA329
+j3A10   LDY #$04     ;#%00000100
+        JSR eA17A
+        CMP #$10     ;#%00010000
+        TXA
+        SBC #$27     ;#%00100111
+        BCS b3A04
+        LDA #$30     ;#%00110000
+        STA a0360
+        JMP j3A30
+
+b3A24   INC a0360
+        LDX #$03     ;#%00000011
+        LDA #$E8     ;#%11101000
+        LDY #$03     ;#%00000011
+        JSR eA329
+j3A30   LDY #$04     ;#%00000100
+        JSR eA17A
+        CMP #$E8     ;#%11101000
+        TXA
+        SBC #$03     ;#%00000011
+        BCS b3A24
+        LDA #$30     ;#%00110000
+        STA a0361
+        JMP j3A50
+
+b3A44   INC a0361
+        LDX #$00     ;#%00000000
+        LDA #$64     ;#%01100100
+        LDY #$03     ;#%00000011
+        JSR eA329
+j3A50   LDY #$04     ;#%00000100
+a3A53   =*+$01
+        JSR eA17A
+        CMP #$64     ;#%01100100
+        TXA
+        SBC #$00     ;#%00000000
+        BCS b3A44
+        LDA #$30     ;#%00110000
+        STA a0362
+        JMP j3A70
+
+b3A64   INC a0362
+        LDX #$00     ;#%00000000
+        LDA #$0A     ;#%00001010
+        LDY #$03     ;#%00000011
+        JSR eA329
+j3A70   LDY #$04     ;#%00000100
+        JSR eA17A
+        CMP #$0A     ;#%00001010
+        TXA
+        SBC #$00     ;#%00000000
+        BCS b3A64
+        LDY #$04     ;#%00000100
+        JSR eA17A
+        LDY #$30     ;#%00110000
+        JSR eA12A
+        STA a0363
+        LDA #$2A     ;#%00101010
+        STA a0364
+        LDY #$00     ;#%00000000
+        LDA (p02),Y
+        CLC
+        ADC #$5F     ;#%01011111
+        TAY
+        LDA #$00     ;#%00000000
+        ADC #$03     ;#%00000011
+        TAX
+        TYA
+        JSR eA2CF
+        LDY #$04     ;#%00000100
+        LDA (p02),Y
+        JSR eA2B9
+        LDY #$04     ;#%00000100
+        LDA (p02),Y
+        JSR eA2B9
+        JSR s3955
+        JMP eA15A
+
+s3AB3   LDA #$EC     ;#%11101100
+        STA a9005
+        LDX #$94     ;#%10010100
+        LDA #$00     ;#%00000000
+        JSR eA2CF
+        LDA #$0D     ;#%00001101
+        JSR eA2CD
+        LDX #$01     ;#%00000001
+        LDA #$3F     ;#%00111111
+        JSR eA1CA
+        LDX #$18     ;#%00011000
+        LDA #$00     ;#%00000000
+        JSR eA2CF
+        LDA #$77     ;#%01110111
+        JSR eA2CD
+        LDX #$01     ;#%00000001
+        LDA #$3F     ;#%00111111
+        JSR eA1CA
+        LDX #$15     ;#%00010101
+        LDA #$10     ;#%00010000
+        JSR eA2CF
+        LDX #$71     ;#%01110001
+        LDA #$C0     ;#%11000000
+        JSR eA2CF
+        LDX #$02     ;#%00000010
+        LDA #$70     ;#%01110000
+        JSR eA181
+        LDY #$2F     ;#%00101111
+b3AF5   LDA f6A20,Y
+        STA f1780,Y
+        DEY
+        BPL b3AF5
+        LDA #<p7010  ;#%00010000
+        STA a900E
+        LDA #>p7010  ;#%01110000
+        STA a900F
+        RTS
+b3B09   JSR eA178
+        STA a0A
+        STX a0B
+        LDX #$00     ;#%00000000
+        LDA (p0A,X)
+        ASL
+        BCC b3B19
+        INX
+        CLC
+b3B19   ADC #$1F     ;#%00011111
+        TAY
+        TXA
+        ADC #$3E     ;#%00111110
+        TAX
+        TYA
+        JSR eA2E5
+        LDY #$03     ;#%00000011
+        JSR eA17A
+        STA a0A
+        STX a0B
+        LDY #$01     ;#%00000001
+        LDA (p0A),Y
+        JSR eA2B9
+        LDY #$04     ;#%00000100
+        JSR eA17A
+        STA a0A
+f3B3B   STX a0B
+        LDY #$02     ;#%00000010
+        LDA (p0A),Y
+        JSR eA2B9
+        JSR s3955
+        LDX #$00     ;#%00000000
+        LDA #$03     ;#%00000011
+        JSR eA07F
+        JSR eA178
+        STA a0A
+        STX a0B
+        LDY #$00     ;#%00000000
+        LDA (p0A),Y
+        CMP #$FF     ;#%11111111
+        BNE b3B09
+        JMP eA142
+
+        LDA #$00     ;#%00000000
+        JSR eA2B9
+        LDA a0158
+        ORA #$FE     ;#%11111110
+        JSR eA2B9
+        LDA a0341
+        JSR eA2B9
+        JSR s24A8
+        LDA #$E3     ;#%11100011
+        LDX #$7F     ;#%01111111
+        JSR eA2CF
+        LDA #$01     ;#%00000001
+        JSR eA2B9
+        JSR s3897
+        JSR s3AB3
+        LDA #$00     ;#%00000000
+        STA a0111
+        SEC
+        SBC a033E
+        PHA
+        LDA #$94     ;#%10010100
+        SBC #$00     ;#%00000000
+        TAX
+        PLA
+        STA a0117
+        STX a0118
+        SEC
+        SBC #$FB     ;#%11111011
+        STA a0119
+        TXA
+        SBC #$7B     ;#%01111011
+        STA a011A
+j3BAA   LDA a0119
+        STA a0A
+        LDA a011A
+        STA a0B
+        LDA #$78     ;#%01111000
+        LDY #$00     ;#%00000000
+        STA (p0A),Y
+        LDA a0119
+        LDX a011A
+        LDY #$11     ;#%00010001
+        JSR eA12A
+        STA a0A
+        STX a0B
+        LDA #$78     ;#%01111000
+        LDY #$00     ;#%00000000
+        STA (p0A),Y
+        LDA a0117
+        STA a0A
+        LDA a0118
+        STA a0B
+        LDY #$05     ;#%00000101
+        LDA #$0C     ;#%00001100
+b3BDD   STA (p0A),Y
+        DEY
+        BPL b3BDD
+        LDA a0117
+        LDX a0118
+        LDY #$17     ;#%00010111
+        JSR eA12A
+        STA a0A
+        STX a0B
+        LDY #$05     ;#%00000101
+        LDA #$0C     ;#%00001100
+b3BF5   STA (p0A),Y
+        DEY
+        BPL b3BF5
+        LDA a0117
+        LDX a0118
+        LDY #$17     ;#%00010111
+        JSR eA12A
+        STA a0A
+        STX a0B
+        LDA #$0E     ;#%00001110
+        LDY #$00     ;#%00000000
+        STA (p0A),Y
+        LDA #$1D     ;#%00011101
+        CLC
+        ADC a0117
+        STA a0117
+        BCC b3C1D
+        INC a0118
+b3C1D   LDA #$1D     ;#%00011101
+        CLC
+        ADC a0119
+        STA a0119
+        BCC b3C2B
+        INC a011A
+b3C2B   INC a0111
+        LDA a0111
+        CMP #$0B     ;#%00001011
+        BEQ b3C38
+        JMP j3BAA
+
+b3C38   LDA a035D
+        LDX a035E
+        JSR eA2CF
+        LDA #$0F     ;#%00001111
+        JSR eA2B9
+        LDA #$04     ;#%00000100
+        JSR eA2B9
+        LDA #$00     ;#%00000000
+        JSR eA2B9
+        JSR s39FC
+        LDA #$49     ;#%01001001
+        LDX #$3E     ;#%00111110
+        JSR eA2CF
+        JSR b3B09
+        LDA a01B4
+        JSR eA2CD
+        LDA #$0C     ;#%00001100
+        JSR eA2B9
+        LDA #$06     ;#%00000110
+        JSR eA2B9
+        LDA #$02     ;#%00000010
+        JSR eA2B9
+        JSR s39FC
+        LDA #$01     ;#%00000001
+        JSR eA2B9
+        LDA #$FE     ;#%11111110
+        JSR eA2B9
+        LDA #$1D     ;#%00011101
+        JSR eA2B9
+        JSR s24A8
+        LDA #$03     ;#%00000011
+        STA a014E
+        LDA #$FF     ;#%11111111
+        STA a0138
+j3C91   JSR eB10A
+        LDA a033F
+        STA a0314    ;IRQ
+        JSR s2000
+        LDA #$1D     ;#%00011101
+        STA a9002
+        LDA a0134
+        AND #$30     ;#%00110000
+        BNE b3D1E
+        LDA a0340
+        STA a0314    ;IRQ
+        JSR s2000
+        LDA #$00     ;#%00000000
+        STA a9002
+        LDA a0134
+        CMP a0138
+        BEQ b3D18
+        LDA a0134
+        BEQ b3CCC
+        LDA a014E
+        EOR #$03     ;#%00000011
+        STA a014E
+b3CCC   LDA #$EE     ;#%11101110
+        SEC
+        SBC a033E
+        PHA
+        LDA #$94     ;#%10010100
+        SBC #$00     ;#%00000000
+        TAX
+        PLA
+        STA a0117
+        STX a0118
+        JSR eA2CF
+        LDX #$00     ;#%00000000
+        LDA a014E
+        LDY #$0A     ;#%00001010
+        JSR eA12A
+        JSR eA2CF
+        LDX #$00     ;#%00000000
+        LDA #$10     ;#%00010000
+        JSR eA1CA
+        LDA a0117
+        LDX a0118
+        LDY #$1D     ;#%00011101
+        JSR eA12A
+        JSR eA2CF
+        LDA #$0D     ;#%00001101
+        SEC
+        SBC a014E
+        JSR eA2CD
+        LDA #$10     ;#%00010000
+        JSR eA1CA
+        LDA a0134
+        STA a0138
+b3D18   JSR s2224
+        JMP j3C91
+
+b3D1E   LDA #$00     ;#%00000000
+        JSR eA2B9
+        LDA #$FE     ;#%11111110
+        JSR eA2B9
+        LDA #$1D     ;#%00011101
+        JSR eA2B9
+        JSR s24A8
+        LDA a014E
+        BNE b3D37
+        TAX
+        RTS
+b3D37   JSR s2CD3
+f3D3B   =*+$01
+        LDA #$01     ;#%00000001
+f3D3E   =*+$02
+        JSR eA2B9
+        LDA a0158
+        JSR eA2B9
+        LDA a0341
+        JSR eA2B9
+        JSR s24A8
+        LDA #$01     ;#%00000001
+        STA a016F
+        LDA #$00     ;#%00000000
+        STA a0134
+        TAX
+        LDA #$01     ;#%00000001
+        RTS 
+
+        !byte $12,$11,$12,$11,$12,$11,$12,$11
+        !byte $12,$11,$12,$11,$12,$11,$12,$11
+        !byte $12,$11,$12,$11,$12,$02,$03,$02
+        !byte $03,$02,$03,$02,$03,$02,$03,$02
+        !byte $03,$02,$03,$02,$03,$02,$03,$02
+        !byte $03,$02,$23,$23,$23,$23,$23,$23
+        !byte $23,$23,$23,$23,$23,$23,$23,$23
+        !byte $23,$23,$23,$23,$23,$23,$23,$23
+        !byte $23,$23,$23,$23,$14,$15,$16,$15
+        !byte $16,$15,$16,$15,$16,$15,$16,$15
+        !byte $16,$15,$16,$15,$16,$17,$23,$23
+        !byte $23,$23,$23,$23,$23,$23,$23,$23
+        !byte $23,$09,$15,$16,$15,$16,$15,$16
+        !byte $15,$16,$15,$16,$15,$16,$15,$16
+        !byte $15,$16,$7A,$23,$23,$23,$23,$23
+        !byte $23,$23,$23,$23,$23,$23,$09,$15
+        !byte $16,$15,$16,$15,$16,$15,$16,$15
+        !byte $16,$15,$16,$15,$16,$15,$16,$7A
+        !byte $23,$23,$23,$23,$23,$23,$23,$23
+        !byte $23,$23,$23,$14,$15,$16,$15,$16
+        !byte $15,$16,$15,$16,$15,$16,$15,$16
+        !byte $15,$16,$15,$16,$17,$23,$23,$23
+        !byte $23,$23,$23,$09,$15,$16,$15,$16
+        !byte $15,$16,$15,$16,$15,$16,$15,$16
+        !byte $15,$16,$7A,$C8,$3F,$A7,$3F,$E7
+        !byte $3F,$DF,$3F,$A2,$3E,$BC,$3F,$AE
+        !byte $3F,$D4,$3F,$1E,$3F,$FC,$3E,$3E
+        !byte $3F,$EA,$3E,$2E,$3F,$5E,$3F,$6E
+        !byte $3F
+f3E3D   !byte $7E,$3F,$8E,$3F,$D8,$3E,$C6,$3E
+        !byte $B4,$3E,$ED,$3F,$00,$09,$02,$01
+        !byte $08,$04,$08,$06,$05,$09,$06,$06
+        !byte $02,$0C,$08,$03,$0B,$09,$FF,$04
+        !byte $07,$02,$05,$03,$04,$06,$03,$06
+        !byte $07,$03,$08,$FF,$08,$07,$04,$09
+        !byte $07,$05,$0A,$07,$07,$0B,$07,$09
+        !byte $FF,$11,$07,$03,$12,$07,$05,$13
+        !byte $07,$07,$FF,$0C,$08,$06,$0D,$08
+        !byte $07,$0E,$08,$08,$0F,$08,$09,$10
+        !byte $08,$0A,$FF,$30,$74,$FA,$74,$A6
+        !byte $76,$F7,$77,$B7,$79,$67,$7C,$04
+        !byte $10,$05,$08
+        !byte $09 ; ORA #$09
+        !text "="
+        !byte $3E ; ROL
+; f483B,X
+        !byte $48 ; PHA
+        !byte $47 ; SRE (p43),Y
+        !byte $52 ; SRE a4552
+        !byte $3B ; SRE (p3B),Y
+        !byte $2D ; AND f2A3E,X
+        !byte $00
+        !byte $4F ; LSR a4F
+        !byte $45 ; EOR f4E,X
+        !byte $3B ; NOP a3B
+        !byte $48 ; PHA
+        !byte $49 ; EOR #$53
+        !byte $37 ; RLA f4E4F,Y
+        !byte $49 ; EOR #$4F
+        !byte $4E ; LSR a2A53
+        !byte $00
+        !byte $37 ; RLA f3B3B,Y
+        !byte $52 ; NOP a52
+        !byte $37 ; RLA f5954,Y
+        !byte $4E ; LSR a4845
+        !byte $45 ; EOR f4C,X
+        !byte $37 ; RLA f3B3B,Y
+        !byte $2E ; ROL
+        !byte $00
+        !byte $4F ; SRE (p4F,X)
+        !byte $4E ; LSR a5247
+        !byte $47 ; EOR (p54,X)
+        !byte $45 ; EOR f4C,X
+        !byte $45 ; EOR (p54,X)
+        !byte $49 ; EOR #$4F
+        !byte $4E ; LSR a3A53
+        !byte $2E
+        !byte $00
+        !byte $50 ; BVC b3F3E
+        !byte $45 ; EOR a53
+        !byte $4F ; SRE (p3B),Y
+        !byte $4E ; LSR a31
+        !byte $37 ; RLA f4F54,Y
+        !byte $37 ; RLA f454D,Y
+        !byte $4E ; LSR a2A55
+        !byte $00
+        !byte $4E ; LSR a4545
+        !byte $4F ; NOP a53
+        !byte $37 ; RLA f4948,Y
+        !byte $4F ; SRE (p3B),Y
+        !byte $4F ; SRE a494E
+        !byte $4F ; SRE a534E
+        !byte $2E
+        !byte $00
+        !byte $37 ; RLA f4742,Y
+        !byte $45 ; EOR a444F
+        !byte $45 ; EOR a3B
+        !byte $4F ; SRE (p54),Y
+        !byte $45 ; EOR (p54,X)
+        !byte $49 ; EOR #$43
+        !byte $2E
+        !byte $00
+        !byte $37 ; RLA f3B3B,Y
+        !byte $52 ; NOP a52
+        !byte $37 ; RLA f5954,Y
+        !byte $4E ; LSR a4845
+        !byte $45 ; EOR f4C,X
+        !byte $37 ; RLA f002A,Y
+        !byte $37 ; RLA f4142,Y
+        !byte $4F ; SRE (p4B,X)
+        !byte $52 ; SRE a52
+        !byte $4F ; SRE a4E55
+        !byte $4F ; NOP a3B
+        !byte $4F ; SRE a2A4E
+        !byte $00
+b3F3E   !byte $37 ; RLA f3B3B,Y
+        !byte $4F ; SRE a45
+        !byte $3B ; NOP f3B,X
+        !byte $4A ; JAM
+        !byte $45 ; EOR a41
+        !byte $4F ; NOP a59
+        !byte $4F ; NOP
+        !byte $37 ; RLA f002A,Y
+        !byte $37 ; RLA f3E3D,Y
+        !byte $3D ; AND f3D3E,X
+        !byte $3E ; ROL
+; f3D3B,X
+        !byte $3E ; ROL
+; f3E3D,X
+        !byte $3D ; AND f2A3E,X
+        !byte $00
+        !byte $37 ; RLA f4948,Y
+        !byte $4F ; SRE a48
+        !byte $4F ; SRE (p43),Y
+        !byte $4F ; SRE a4552
+        !byte $4F ; SRE (p3B),Y
+        !byte $37 ; RLA f2A3B,Y
+        !byte $00
+        !byte $37 ; RLA f4145,Y
+        !byte $4F ; SRE (p59),Y
+        !byte $37 ; RLA f4550,Y
+        !byte $45 ; EOR (p53,X)
+        !byte $45 ; EOR f3B3B,Y
+        !byte $37 ; RLA f002A,Y
+        !byte $37 ; RLA f5053,Y
+        !byte $45 ; EOR a45
+        !byte $4F ; NOP a3B
+        !byte $4A ; JAM
+        !byte $45 ; EOR f4E,X
+        !byte $4E ; LSR a5245
+        !byte $37 ; RLA f002A,Y
+        !byte $37 ; RLA f4441,Y
+        !byte $4E ; LSR f45,X
+        !byte $4E ; LSR a5554
+        !byte $4A ; JAM
+        !byte $45 ; EOR a3B
+        !byte $37 ; RLA f3B3B,Y
+        !byte $2E
+        !byte $00
+        !byte $37 ; RLA f454E,Y
+        !byte $4F ; SRE f3B,X
+        !byte $48 ; PHA
+        !byte $49 ; EOR #$47
+        !byte $48 ; PHA
+        !byte $4F ; SRE (p43),Y
+        !byte $4F ; SRE a4552
+        !byte $2E
+        !byte $00
+        !byte $4F ; SRE (p50),Y
+        !byte $45 ; EOR a45
+        !byte $4F ; NOP a3B
+        !byte $4A ; JAM
+        !byte $45 ; EOR f4E,X
+        !byte $4E ; LSR a5245
+        !byte $2E
+        !byte $00
+        !byte $45 ; EOR a41
+        !byte $4F ; SRE (p59),Y
+        !byte $37 ; RLA f4550,Y
+        !byte $45 ; EOR (p53,X)
+        !byte $45 ; EOR f002A,Y
+        !byte $50 ; BVC e400B
+        !byte $45 ; EOR f53,X
+        !byte $45 ; EOR a3B
+        !byte $45 ; EOR a4E45
+        !byte $45 ; EOR f2A,X
+        !byte $00
+        !byte $45 ; EOR (p44,X)
+        !byte $4E ; LSR f45,X
+        !byte $4E ; LSR a5554
+        !byte $4A ; JAM
+        !byte $45 ; EOR a2A
+        !byte $00
+        !byte $4A ; JAM
+        !byte $45 ; EOR a53
+        !byte $45 ; EOR f4D,X
+        !byte $45 ; EOR a2A
+        !byte $00
+        !byte $45 ; EOR (p55),Y
+        !byte $49 ; EOR #$54
+        !byte $2E
+        !byte $00
+        !byte $2D ; AND f003E,X
+        !byte $24 ; BIT a172D
+        !byte $17 ; RLA (p23,X)
+        !byte $0F ; NOP f00,X
+        !byte $00,$00,$00,$00,$00,$00,$00,$00
+        !byte $00
