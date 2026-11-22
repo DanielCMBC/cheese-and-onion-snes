@@ -173,9 +173,16 @@ set_cols
         beq ++
         lda #WOBJ_OPEN
         sta+3 $002125
+        lda win2_open           ; closed -> open: start the hot sweep
+        bne +
+        lda #1
+        sta win2_open
+        sta frame_go
+        sta saw_open
         bra +
 ++      lda #WOBJ_CLOSED
         sta+3 $002125
+        stz win2_open
 +       pla
         plp
         rts
@@ -199,7 +206,16 @@ work_chunk
         xce                     ; native mode
         rep #$10
         !rl
+        lda frame_go            ; hot sweep first (once the screen layout is settled)
+        beq +
         lda st_state
+        cmp #2
+        bcs +                   ; 2 = list rebuild, 3 = layout step
+        lda list_dirty
+        bne +
+        jsr hot_chunk
+        bra .out
++       lda st_state
         beq .map
         cmp #1
         beq .chars
@@ -750,8 +766,9 @@ char_chunk
         sep #$20
         !as
         lda FORCE,x
-        ora HOT,x
         bne .check
+        lda HOT,x               ; hot characters belong to the hot sweep, which reads
+        bne .counted            ; them while the display is open (never mid-update)
         lda pass_ctr            ; a quiet character: only every 8th pass
         and #$07
         bne .counted
@@ -764,6 +781,46 @@ char_chunk
         beq +
         bpl .next
 +       rts
+
+; Hot sweep: right after the game opens the display (or at vblank on screens
+; without a split), check every character that changed recently. While the
+; display is open the game is not rewriting characters, so they all come from
+; one game frame and the next upload shows that frame without mixing.
+!zone hot_chunk
+hot_chunk
+        lda #CHUNK_BUDGET
+        sta cnt
+.next
+        ldx hot_pos
+        cpx list_len
+        bcc +
+        ldx #$0000              ; sweep done
+        stx hot_pos
+        stz frame_go
+        rts
++       lda USED_LIST,x
+        inx
+        stx hot_pos
+        sta code_tmp
+        rep #$20
+        !al
+        and #$00FF
+        tax
+        sep #$20
+        !as
+        lda HOT,x
+        beq .skip
+        jsr check_char
+        lda cnt
+        sec
+        sbc #2
+        sta cnt
+        beq +
+        bpl .next
++       rts
+.skip   dec cnt
+        bne .next
+        rts
 
 ; X = code. Compare 8 words with the shadow (unrolled), convert changed line
 ; pairs, queue the code if anything changed.

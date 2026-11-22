@@ -117,6 +117,10 @@ layout_hold     = VAR + $5D     ; screen layout just changed: keep the picture b
 irq_mode        = VAR + $5E     ; timer IRQ: 0 = end a raster wait, 1 = copy $9002 into window 2
 irq2_pending    = VAR + $5F     ; the line-end timer IRQ is still to come
 t_hi            = VAR + $60
+frame_go        = VAR + $61     ; the display just opened: sweep the hot characters now
+saw_open        = VAR + $62     ; the display opened since the last vblank
+win2_open       = VAR + $63     ; window 2 (the raster split) is open
+hot_pos         = VAR + $64     ; word: position of the hot sweep in USED_LIST
 
 ; Colour window = window 1 AND window 2. Window 2 spans the full width and is
 ; inverted (empty) while the game has the display closed ($9002 columns = 0).

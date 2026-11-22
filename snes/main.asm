@@ -328,8 +328,10 @@ setup_display
         sta WOBJSEL             ; colour window = window 1 and window 2 ...
         lda #$04
         sta $212B               ; ... combined with AND (WOBJLOG)
-        lda #$40
-        sta CGWSEL              ; black outside the colour window
+        lda #$60                ; black outside the colour window, and colour math
+        sta CGWSEL              ; only there (it is prevented inside the window)
+        lda #$21                ; add the fixed colour to BG1 and the backdrop:
+        sta $2131               ; outside the picture = the VIC border colour (CGADSUB)
         lda #$01                ; HDMA channel 1 -> WH0/WH1
         sta DMAP1
         lda #<WH0
@@ -444,10 +446,19 @@ vec_irq_emu
         and #$7F
         beq ++
         lda #WOBJ_OPEN
+        sta+3 $002125           ; WOBJSEL
+        lda $7E0000 + win2_open ; closed -> open: start the hot sweep
+        bne +++
+        lda #1
+        sta $7E0000 + win2_open
+        sta $7E0000 + frame_go
+        sta $7E0000 + saw_open
         bra +++
 ++      lda #WOBJ_CLOSED
-+++     sta+3 $002125           ; WOBJSEL
+        sta+3 $002125
         lda #0
+        sta $7E0000 + win2_open
++++     lda #0
         sta $7E0000 + irq2_pending
 +       lda+3 $004211           ; acknowledge the timer
         lda #$81                ; timer IRQ off: NMI + joypad
@@ -471,6 +482,13 @@ nmi_body
         plb                     ; data bank $00 for the PPU registers
         lda RDNMI
         jsr update_display
+        jsr set_border
+        lda $7E0000 + saw_open  ; screens without a raster split never "open":
+        bne +                   ; sweep the hot characters from vblank instead
+        lda #1
+        sta $7E0000 + frame_go
++       lda #0
+        sta $7E0000 + saw_open
 
         ; ---- palettes
         lda $7E0000 + pal_dirty
@@ -651,6 +669,50 @@ nmi_body
 +       lda $7E0000 + snd_seq
         inc
         sta $7E0000 + snd_seq
+        rts
+
+; ---- VIC border colour ($900F bits 0-2) -> the fixed colour that colour math
+; adds outside the picture (COLDATA takes red, green and blue as 5-bit values).
+        !as
+set_border
+        lda $7E0000 + VIC+15
+        and #$07
+        asl
+        rep #$20
+        !al
+        and #$00FF
+        tax
+        lda border_rgb,x
+        sta $7E0000 + d_tmp
+        and #$001F
+        ora #$0020              ; red
+        sep #$20
+        !as
+        sta $2132
+        rep #$20
+        !al
+        lda $7E0000 + d_tmp
+        lsr
+        lsr
+        lsr
+        lsr
+        lsr
+        and #$001F
+        ora #$0040              ; green
+        sep #$20
+        !as
+        sta $2132
+        rep #$20
+        !al
+        lda $7E0000 + d_tmp
+        xba
+        lsr
+        lsr
+        and #$001F
+        ora #$0080              ; blue
+        sep #$20
+        !as
+        sta $2132
         rts
 
 ; ---- VIC position and raster split -> BG1 scroll and the window HDMA table.
@@ -874,6 +936,7 @@ kernal_pal_vic
         !byte $0C, $26, $16, $2E, $00, $C0, $00, $00   ; VIC-20 PAL KERNAL, $EDE4
         !byte $00, $00, $00, $00, $00, $00, $00, $1B
 cols_sites      !binary "gen/cols_sites.bin"
+border_rgb      !binary "gen/vic_rgb.bin"       ; VIC-20 palette, BGR555
 spc_image       !binary "gen/spc.bin"
 ks_low          !binary "gen/ks_low.bin"
 ks_vic          !binary "gen/ks_vic.bin"
